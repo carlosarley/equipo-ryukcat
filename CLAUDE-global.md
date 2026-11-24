@@ -1,7 +1,9 @@
 ## Recursos multimedia (todos los proyectos)
 - Para imagenes, audio o recursos graficos, buscar SIEMPRE primero en Openverse: https://openverse.org/es-co
   (API: https://api.openverse.org/v1/images/ y https://api.openverse.org/v1/audio/)
-- Preferir licencias CC0, CC BY o CC BY-SA y registrar la atribucion (autor, licencia, enlace) en CREDITS.md del proyecto.
+- Licencias: preferir SIEMPRE CC0 o dominio publico (no piden credito). CC BY o CC BY-SA solo si no hay alternativa y avisando antes al usuario, porque obligan a dar credito al publicar. Nunca NC ni ND.
+- Creditos publicos SOLO cuando la licencia los exige (CC BY / BY-SA). No dar creditos de cortesia: ni a prompts, ni a guias, ni a skills, ni a CC0.
+- Registro interno (no se publica): licencias.md del proyecto con recurso, licencia y enlace, para poder demostrar el permiso si alguien reclama.
 - Usar otra fuente solo si Openverse no tiene nada adecuado, y avisar antes.
 
 ## Mapa de herramientas instaladas

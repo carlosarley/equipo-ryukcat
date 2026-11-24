@@ -1,6 +1,6 @@
 # Prompts de motion graphics (biblioteca del animador)
 
-Fuente: prompt-motion.com, biblioteca gratuita de unos 240 videos hechos con Claude Opus (desde oct 2026), cada uno con su prompt o skill. Los prompts son de quienes los publicaron en X; el sitio permite copiarlos con credito. Leida el 24-nov-2026 (muestra de 10 entradas).
+Fuente: prompt-motion.com, biblioteca gratuita de unos 240 videos hechos con Claude Opus (desde oct 2026), cada uno con su prompt o skill. El sitio permite copiar y usar los prompts libremente. Los videos que hagamos con ellos son nuestros y no llevan credito. Leida el 24-nov-2026 (muestra de 10 entradas).
 Lo usan: animador (principal), creativo (anuncios en video), guionista y disenador.
 Categorias del sitio: Product UI, Phone, Charts, Diagrams, Kinetic type, Shapes, Particles, Characters, Photos, Music, Code.
 Para nuevas ideas: buscar ahi por categoria y adaptar (prompt-motion.com/customize reescribe un prompt segun objetivo, formato y colores).
@@ -29,7 +29,7 @@ Para nuevas ideas: buscar ahi por categoria y adaptar (prompt-motion.com/customi
 - Referencias de peliculas o creadores = describir la estetica (paleta, luz, encuadre). Nunca recrear personajes, escenas concretas ni marcas de otros (ej. no "la pelea aerea de [pelicula]") en trabajos publicos o comerciales.
 - Combinar con conocimiento/estilos-animacion.md: tema + bloque de estilo + plantilla de aqui.
 
-## Ejemplos reales vistos (para inspiracion; credito a sus autores)
+## Ejemplos reales vistos (solo referencia interna para buscarlos)
 - "Claude motion designer showreel": @stephanlivera (Opus, esfuerzo maximo) y @tequilafunks (con Remotion), mismo prompt de showreel de 15 s. Kiran (@sudo_kiran) solo escribio "Go all out."
 - "Recursion explained in genres": @emollick. Explicativo donde cada parte cambia de genero visual.
 - "Four seasons train window": @itsolelehmann. Escena de atmosfera con referencia estetica.

@@ -1,6 +1,6 @@
 # Estilos de animacion con codigo (biblioteca del animador)
 
-Fuente: "Guia ESTILO - 10 estilos de animacion con Claude", de @_mati.alvez (instagram.com/_mati.alvez), guia gratuita, nov 2026. Adaptado para HyperFrames.
+Fuente: "Guia ESTILO - 10 estilos de animacion con Claude", de @_mati.alvez (instagram.com/_mati.alvez), guia gratuita, nov 2026. Adaptado para HyperFrames. Referencia interna: los videos que hagamos con estas tecnicas no llevan credito.
 Lo usan: animador (principal), creativo y guionista (para elegir estilo), disenador (referencias visuales).
 
 ## Formula

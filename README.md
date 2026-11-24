@@ -6,7 +6,7 @@ Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desar
 |---|---|---|
 | director | Opus | Jefe. Sesion principal: planifica, reparte, revisa, guarda lecciones. |
 | lector | Haiku | Lee, busca e investiga. Nunca edita. |
-| recursos | Haiku | Imagenes y audio de Openverse + CREDITS.md. |
+| recursos | Haiku | Imagenes y audio de Openverse (CC0 primero, sin creditos salvo que la licencia los exija). |
 | publicador | Haiku | Titulo, miniatura, SEO, capitulos, shorts. |
 | guionista | Sonnet | Ideas, ganchos y guiones en tu voz. |
 | implementador | Sonnet | Codigo, web, video con codigo, Blender. |
