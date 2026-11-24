@@ -13,6 +13,15 @@ Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desar
 | sonidista | Sonnet | Efectos, musica y mezcla con grabaciones reales. |
 | revisor | Sonnet | Control de calidad final. Nunca edita. |
 
+## Instalar en Windows (Claude Code en tu PC)
+```powershell
+git clone https://github.com/carlosarley/equipo-ryukcat $HOME\equipo-ryukcat
+```
+```powershell
+powershell -ExecutionPolicy Bypass -File $HOME\equipo-ryukcat\instalar.ps1
+```
+Para actualizar: `git -C $HOME\equipo-ryukcat pull` y vuelve a correr `instalar.ps1`.
+
 ## Por que el director es la sesion principal
 En Claude Code los subagentes no pueden lanzar otros subagentes. Si el director fuera un subagente, no podria mandar a nadie. Por eso corre como sesion principal en Opus y los especialistas son sus subagentes.
 
