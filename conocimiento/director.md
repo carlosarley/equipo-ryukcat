@@ -5,3 +5,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Los subagentes no pueden lanzar otros subagentes; el director tiene que ser la sesion principal.
 - 2026-11-24: Desde una sesion en la nube no se pueden crear repos nuevos en GitHub; el usuario los crea y luego se conectan.
 - 2026-11-24: El usuario NO quiere dar creditos de cortesia. Solo los que exige la licencia (CC BY / BY-SA). Preferir CC0 y dominio publico; registro interno en licencias.md.
+- 2026-11-24: Video de 30 s con Opus ~14-15 USD y 1.5-2 h; casi todo en arreglos. Abrir sesion nueva por ronda de arreglos y guardar plan y decisiones en archivos.
