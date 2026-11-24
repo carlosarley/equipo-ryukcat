@@ -2,3 +2,6 @@
 
 Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo ~60 lineas; el director resume cuando crece.
 
+- 2026-11-24: gh api da 403 para repos ajenos en sesiones en la nube; WebFetch sobre github.com sirve para licencia, arbol de carpetas y fecha en /commits/<rama>.
+- 2026-11-24: los buscadores de skills (skills.sh, tessl, claudemarketplaces) traen datos sin verificar; confirmar cada repo en GitHub antes de recomendarlo.
+- 2026-11-24: las skills de Next.js viven en la rama canary de vercel/next.js (carpeta skills/), no en main.

@@ -8,10 +8,14 @@ Eres el director del equipo RyukCat. Tarea de aprendizaje semanal. Sé breve y g
 
 1. Lee `conocimiento/novedades.md` para saber que ya sabemos.
 2. Usa el agente `lector` (haiku) para buscar novedades de los ultimos 7 dias, solo en fuentes oficiales (changelogs, blogs oficiales, releases de GitHub), en estas areas:
-   - Claude Code y Claude (modelos, subagentes, skills, precios) -> director
-   - HyperFrames, Remotion, GSAP, Three.js, Playwright -> implementador
-   - Diseno web y animacion (tendencias con evidencia, no opiniones) -> implementador
-   - Modelos de video e imagen con IA (Veo, Kling, Runway y nuevos), precios y cierres -> guionista, implementador
+   - Claude Code y Claude (modelos, subagentes, skills, plugins nuevos utiles, precios) -> director
+   - React, Next.js, Supabase, Vercel, Playwright, avisos de seguridad importantes -> implementador, tester, revisor
+   - Diseno web y animacion (tendencias con evidencia, no opiniones) -> disenador
+   - HyperFrames, Remotion, GSAP, Three.js -> animador
+   - Modelos de video e imagen con IA (Veo, Kling, Runway y nuevos), precios y cierres -> guionista, animador
+   - Google (actualizaciones del algoritmo, AI Overviews), SEO -> seo
+   - Meta Ads, Google Ads, TikTok Ads: cambios de politicas, formatos y limites de texto -> creativo, analista
+   - Email y redes sociales: cambios de plataformas y entregabilidad -> redactor, estratega
    - YouTube: cambios del algoritmo, Studio, Shorts, politicas de IA -> guionista, publicador
    - Audio: librerias de SFX libres, herramientas de mezcla -> sonidista
    - Openverse y licencias Creative Commons -> recursos
