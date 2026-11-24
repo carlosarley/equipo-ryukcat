@@ -1,0 +1,36 @@
+# Equipo RyukCat
+
+Equipo de agentes de Claude Code: un director (Opus) y siete especialistas, repartidos por modelo para ahorrar creditos, que aprenden de cada trabajo y de las novedades del sector.
+
+| Agente | Modelo | Rol |
+|---|---|---|
+| director | Opus | Jefe. Sesion principal: planifica, reparte, revisa, guarda lecciones. |
+| lector | Haiku | Lee, busca e investiga. Nunca edita. |
+| recursos | Haiku | Imagenes y audio de Openverse + CREDITS.md. |
+| publicador | Haiku | Titulo, miniatura, SEO, capitulos, shorts. |
+| guionista | Sonnet | Ideas, ganchos y guiones en tu voz. |
+| implementador | Sonnet | Codigo, web, video con codigo, Blender. |
+| sonidista | Sonnet | Efectos, musica y mezcla con grabaciones reales. |
+| revisor | Sonnet | Control de calidad final. Nunca edita. |
+
+## Por que el director es la sesion principal
+En Claude Code los subagentes no pueden lanzar otros subagentes. Si el director fuera un subagente, no podria mandar a nadie. Por eso corre como sesion principal en Opus y los especialistas son sus subagentes.
+
+## Instalar
+```bash
+git clone https://github.com/<tu-usuario>/equipo-ryukcat ~/equipo-ryukcat
+```
+```bash
+~/equipo-ryukcat/instalar.sh --director
+```
+Sin `--director`, usalo solo cuando quieras con `claude --agent director`.
+
+## Como aprende
+1. **De cada trabajo:** cada agente lee sus lecciones (`conocimiento/<agente>.md`) al empezar y reporta "Lecciones nuevas" al terminar. El director guarda solo las verificadas y hace commit.
+2. **De las novedades:** una tarea programada semanal (`rutinas/aprendizaje-semanal.md`) busca cambios en fuentes oficiales, actualiza `conocimiento/novedades.md` y abre un pull request para que lo apruebes.
+
+## Estructura
+- `agentes/` definiciones de los agentes
+- `conocimiento/` lecciones por agente y novedades del sector
+- `rutinas/` prompts de tareas programadas
+- `instalar.sh` enlaza todo en `~/.claude`
