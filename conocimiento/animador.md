@@ -7,3 +7,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Formula que funciona: prompt base + tema + bloque de estilo, deterministico, gancho a los 2 s. Ver estilos-animacion.md.
 - 2026-11-24: Titulares de 132-148 px en Archivo wdth 120 no caben en 1080 px si la linea pasa de ~12 caracteres. Medir el ancho real con la fuente cargada antes de fijar tamano, o partir la linea.
 - 2026-11-24: Google Fonts carga desde la nube; Archivo con eje ancho: family=Archivo:wdth,wght@62..125,100..900.
+- 2026-11-24: HyperFrames con una funcion render(t): tl.to(S,{t:15,ease:"none",modifiers:{t:v=>{render(v);return v}}}) (onUpdate no se dispara al hacer seek). Registrar literal: window.__timelines["main"] = tl.
+- 2026-11-24: Fuentes variables: bajar del repo google/fonts (ofl/archivo/Archivo[wdth,wght].ttf); el CSS de Google con UA viejo da solo estaticas. Render 1080x1920 60 fps draft ~80 s con 4 CPU.
+- 2026-11-24: snapshot --keep reutiliza nombres: borrar la carpeta antes de releer cuadros editados.
