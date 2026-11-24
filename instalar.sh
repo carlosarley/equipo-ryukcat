@@ -11,6 +11,9 @@ ln -sfn "$REPO" "$HOME/.claude/equipo"
 find "$A" -maxdepth 1 -type l -lname "$REPO/*" -delete
 find "$REPO/agentes" -name '*.md' | while read -r f; do ln -sf "$f" "$A/$(basename "$f")"; done
 
+# Skills externas del equipo (skills.txt)
+bash "$REPO/instalar-skills.sh" | grep -v "^ok " || true
+
 # Reglas del equipo en el CLAUDE.md global (reemplaza la version anterior)
 CM="$HOME/.claude/CLAUDE.md"; touch "$CM"
 python3 - "$CM" "$REPO/CLAUDE-equipo.md" <<'PY'

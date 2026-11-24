@@ -1,6 +1,6 @@
 # Equipo RyukCat
 
-Equipo de agentes de Claude Code: un director (Opus) y siete especialistas, repartidos por modelo para ahorrar creditos, que aprenden de cada trabajo y de las novedades del sector.
+Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desarrollo, contenido, marketing y publicidad, repartidos por modelo para ahorrar creditos, que aprenden de cada trabajo y de las novedades del sector.
 
 | Agente | Modelo | Rol |
 |---|---|---|
@@ -28,6 +28,10 @@ Sin `--director`, usalo solo cuando quieras con `claude --agent director`.
 ## Como aprende
 1. **De cada trabajo:** cada agente lee sus lecciones (`conocimiento/<agente>.md`) al empezar y reporta "Lecciones nuevas" al terminar. El director guarda solo las verificadas y hace commit.
 2. **De las novedades:** una tarea programada semanal (`rutinas/aprendizaje-semanal.md`) busca cambios en fuentes oficiales, actualiza `conocimiento/novedades.md` y abre un pull request para que lo apruebes.
+
+## Skills y plugins
+- Skills externas: lista en `skills.txt` (marketingskills, claude-ads, Vercel, Supabase, superpowers). `instalar.sh` las instala; para agregar una, sumala a la lista con su repo.
+- Plugins del catalogo (se instalan desde claude.ai): claude-security, Backend Design.
 
 ## Estructura
 - `agentes/` definiciones de los agentes
