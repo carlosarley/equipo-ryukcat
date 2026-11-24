@@ -10,3 +10,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: HyperFrames con una funcion render(t): tl.to(S,{t:15,ease:"none",modifiers:{t:v=>{render(v);return v}}}) (onUpdate no se dispara al hacer seek). Registrar literal: window.__timelines["main"] = tl.
 - 2026-11-24: Fuentes variables: bajar del repo google/fonts (ofl/archivo/Archivo[wdth,wght].ttf); el CSS de Google con UA viejo da solo estaticas. Render 1080x1920 60 fps draft ~80 s con 4 CPU.
 - 2026-11-24: snapshot --keep reutiliza nombres: borrar la carpeta antes de releer cuadros editados.
+- 2026-11-24: Un push de camara con scale desde el centro saca de la zona segura los textos pegados al margen; anclar transform-origin en el margen.
+- 2026-11-24: Medir el ancho real del texto antes de fijar el ancho de su burbuja (clip-path inset(0) lo corta).
+- 2026-11-24: Ronda de arreglos con agente nuevo leyendo archivos: rapida y barata (~5 min). Funciona; repetir el patron.
