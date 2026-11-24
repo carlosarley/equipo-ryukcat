@@ -14,15 +14,15 @@ find "$REPO/agentes" -name '*.md' | while read -r f; do ln -sf "$f" "$A/$(basena
 # Skills externas del equipo (skills.txt)
 bash "$REPO/instalar-skills.sh" | grep -v "^ok " || true
 
-# Reglas del equipo en el CLAUDE.md global (reemplaza la version anterior)
+# CLAUDE.md global: instrucciones generales (CLAUDE-global.md) + reglas del equipo, reemplazando versiones anteriores
 CM="$HOME/.claude/CLAUDE.md"; touch "$CM"
-python3 - "$CM" "$REPO/CLAUDE-equipo.md" <<'PY'
+python3 - "$CM" "$REPO/CLAUDE-global.md" "$REPO/CLAUDE-equipo.md" <<'PY2'
 import re, sys
-cm, eq = sys.argv[1], open(sys.argv[2]).read().strip()
+cm = sys.argv[1]; g = open(sys.argv[2]).read().strip(); eq = open(sys.argv[3]).read().strip()
 s = open(cm).read()
-s = re.sub(r"\n*## Equipo RyukCat.*?(?=\n## |\Z)", "", s, flags=re.S).rstrip()
-open(cm, "w").write(s + "\n\n" + eq + "\n")
-PY
+s = re.sub(r"\n*## (Recursos multimedia|Mapa de herramientas|Video con IA|Blender|Equipo RyukCat).*?(?=\n## |\Z)", "", "\n" + s, flags=re.S).strip()
+open(cm, "w").write(((s + "\n\n") if s else "") + g + "\n\n" + eq + "\n")
+PY2
 
 # Opcional: que la sesion principal sea el director (Opus)
 if [ "${1:-}" = "--director" ]; then
