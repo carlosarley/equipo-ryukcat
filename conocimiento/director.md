@@ -7,3 +7,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: El usuario NO quiere dar creditos de cortesia. Solo los que exige la licencia (CC BY / BY-SA). Preferir CC0 y dominio publico; registro interno en licencias.md.
 - 2026-11-24: Video de 30 s con Opus ~14-15 USD y 1.5-2 h; casi todo en arreglos. Abrir sesion nueva por ronda de arreglos y guardar plan y decisiones en archivos.
 - 2026-11-24: Primer anuncio completo (A WhatsApp 15 s): flujo lector -> creativo (3 conceptos) -> animador (stills) -> usuario elige -> animador + sonidista en paralelo -> revision -> ronda de arreglos con agentes nuevos -> revisor. Funciono. Licencias.md debe incluir tambien fuentes y librerias.
+- 2026-11-25: no dejar al tester (haiku) con Monitor de builds largos: manda avisos vacios en bucle; pedirle builds en background sin monitor, o probar yo.
