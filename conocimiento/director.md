@@ -8,3 +8,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Video de 30 s con Opus ~14-15 USD y 1.5-2 h; casi todo en arreglos. Abrir sesion nueva por ronda de arreglos y guardar plan y decisiones en archivos.
 - 2026-11-24: Primer anuncio completo (A WhatsApp 15 s): flujo lector -> creativo (3 conceptos) -> animador (stills) -> usuario elige -> animador + sonidista en paralelo -> revision -> ronda de arreglos con agentes nuevos -> revisor. Funciono. Licencias.md debe incluir tambien fuentes y librerias.
 - 2026-11-25: no dejar al tester (haiku) con Monitor de builds largos: manda avisos vacios en bucle; pedirle builds en background sin monitor, o probar yo.
+- 2026-11-25: tras builds o pruebas, cerrar demonios de Gradle/Kotlin, emuladores de Firebase (puerto 9000) y Supabase local: dejaron 5 GB ocupados.
+- 2026-11-25: con mas de 5 agentes en paralelo se agoto el limite de 5 h; trabajar por tandas de 3-5 y proyecto por proyecto (pedido de Carlos).
+- 2026-11-25: claude-security solo corre en la sesion principal con Dynamic workflows; el revisor audita bien con security-review y el implementador arregla con tests.

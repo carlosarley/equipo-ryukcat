@@ -3,3 +3,6 @@
 Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo ~60 lineas; el director resume cuando crece.
 
 - 2026-11-25: una lista que arranca en [] no distingue vacia de no cargada; para ocultar algo por su tamano usar bandera de listo y mostrar mientras no llegue.
+- 2026-11-25: probar migraciones con 'npx supabase start -x edge-runtime,studio,realtime,storage-api' + 'supabase test db'; pglast solo valida sintaxis (no detecta recursion RLS 42P17).
+- 2026-11-25: grant por columna rompe select * del cliente: mover el secreto a otra tabla. Triggers de proteccion SECURITY INVOKER.
+- 2026-11-25: Edit/Write exigen Read previo; scripts con regex o comillas van en archivo con Write, no en heredoc.
