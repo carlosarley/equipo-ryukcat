@@ -11,3 +11,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: tras builds o pruebas, cerrar demonios de Gradle/Kotlin, emuladores de Firebase (puerto 9000) y Supabase local: dejaron 5 GB ocupados.
 - 2026-11-25: con mas de 5 agentes en paralelo se agoto el limite de 5 h; trabajar por tandas de 3-5 y proyecto por proyecto (pedido de Carlos).
 - 2026-11-25: claude-security solo corre en la sesion principal con Dynamic workflows; el revisor audita bien con security-review y el implementador arregla con tests.
+- 2026-11-25: Supabase CLI en agente pide --yes para db push y functions deploy en prod: pedir confirmacion explicita a Carlos antes; respaldar con 'db dump --linked' (datos y esquema) a ~/.secrets/<app>/respaldos.
+- 2026-11-25: antes de commitear, revisar git status: si los cambios del agente se mezclan con trabajo sin commit de Carlos en los mismos archivos, no commitear y avisar.
