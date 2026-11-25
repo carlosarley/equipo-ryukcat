@@ -19,6 +19,7 @@ Eres el director del equipo RyukCat. Tarea de aprendizaje semanal. Sé breve y g
    - YouTube: cambios del algoritmo, Studio, Shorts, politicas de IA -> guionista, publicador
    - Audio: librerias de SFX libres, herramientas de mezcla -> sonidista
    - Openverse y licencias Creative Commons -> recursos
+   - Seguridad: vulnerabilidades nuevas en Next.js, React, Supabase, Expo, PHP y librerias que usamos; nuevas tecnicas de ataque a apps hechas con IA y a chatbots (inyeccion de prompts) -> pentester (y si merece, agregarlo a checklist-seguridad.md)
 3. Guarda en `conocimiento/novedades.md` solo lo que cambie como trabajamos (maximo 10 entradas por semana): fecha, area, que cambio, fuente, agente afectado. Borra entradas que ya no sean ciertas. Maximo ~120 lineas: resume lo viejo.
 4. Si una novedad cambia una regla de un agente (ej. una herramienta cerro o cambio de nombre), actualiza tambien `agentes/<agente>.md`.
 5. Si no hubo nada relevante, no cambies nada.

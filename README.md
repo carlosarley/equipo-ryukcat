@@ -12,6 +12,7 @@ Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desar
 | implementador | Sonnet | Codigo, web, video con codigo, Blender. |
 | sonidista | Sonnet | Efectos, musica y mezcla con grabaciones reales. |
 | revisor | Sonnet | Control de calidad final. Nunca edita. |
+| pentester | Sonnet | Hacker etico: ataca nuestras apps con prueba de concepto; luego re-test. |
 
 ## Instalar en Windows (Claude Code en tu PC)
 ```powershell
