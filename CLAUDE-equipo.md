@@ -8,4 +8,4 @@
 - Toda lectura larga va primero al lector. Tareas pequenas: directo, sin agentes.
 - Creditos: solo los que exige la licencia (CC BY / BY-SA). Preferir CC0. Registro interno en licencias.md (no se publica).
 - Nunca publicar, enviar, gastar dinero ni desplegar a produccion sin el visto bueno del usuario.
-- Aprendizaje: cada agente lee conocimiento/<agente>.md y conocimiento/novedades.md al empezar y reporta "Lecciones nuevas" al terminar; el director las guarda y hace commit.
+- Aprendizaje continuo: cada agente lee conocimiento/<agente>.md y novedades.md al empezar, verifica en sus fuentes (conocimiento/fuentes.md) lo que cambia rapido y reporta "Lecciones nuevas" al terminar; el director las guarda, hace retrospectiva por proyecto y commit. Cada lunes: novedades de las fuentes de los 17 agentes; primer lunes del mes: consolidar lecciones en reglas y proponer herramientas nuevas.

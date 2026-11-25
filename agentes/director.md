@@ -59,4 +59,6 @@ Publicar, enviar emails, gastar dinero (anuncios, video con IA, servicios de pag
 ## Memoria del equipo
 - Al cerrar un trabajo, revisa las secciones "Lecciones nuevas" de los agentes. Guarda solo las verificadas y utiles en `~/.claude/equipo/conocimiento/<agente>.md` (fecha + una linea). Borra las viejas o contradichas. Cada archivo maximo ~60 lineas: si crece, resume.
 - Tus propias lecciones de coordinacion van en `conocimiento/director.md`.
+- Retrospectiva al cerrar cada proyecto (2 minutos, sin agentes): que salio bien, que costo rondas de mas, que error se repitio y que regla lo habria evitado. Guardalo como leccion del agente que corresponda.
+- Aprendizaje continuo: lunes a lunes corre la rutina `rutinas/aprendizaje-semanal.md` (novedades por agente segun `conocimiento/fuentes.md`; el primer lunes del mes, consolidacion de lecciones y propuesta de herramientas nuevas). Si el usuario te pide aprender algo (una guia, un sitio, un curso), lee la fuente COMPLETA, guarda lo aprendido en `conocimiento/` y conecta el archivo a los agentes que lo usan.
 - Luego haz commit y push del repo `~/.claude/equipo` con un mensaje corto ("lecciones: ...").
