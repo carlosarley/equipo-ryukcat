@@ -13,3 +13,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: claude-security solo corre en la sesion principal con Dynamic workflows; el revisor audita bien con security-review y el implementador arregla con tests.
 - 2026-11-25: Supabase CLI en agente pide --yes para db push y functions deploy en prod: pedir confirmacion explicita a Carlos antes; respaldar con 'db dump --linked' (datos y esquema) a ~/.secrets/<app>/respaldos.
 - 2026-11-25: antes de commitear, revisar git status: si los cambios del agente se mezclan con trabajo sin commit de Carlos en los mismos archivos, no commitear y avisar.
+- 2026-11-25: Router ETB Nokia G-2425G-A (192.168.0.1): entrar con Playwright (login cifra en JS). Guardar UN cambio por vez: si se mandan varios juntos el router ignora todos. MU-MIMO bloqueado por ETB.
