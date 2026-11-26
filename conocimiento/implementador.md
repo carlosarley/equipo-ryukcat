@@ -8,3 +8,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: Edit/Write exigen Read previo; scripts con regex o comillas van en archivo con Write, no en heredoc.
 - 2026-11-26: emulador RTDB solo aplica reglas al namespace por defecto; declarar database como lista con ambas instance (demo-x y <proyecto>-default-rtdb).
 - 2026-11-26: borrar cuentas del Auth emulator cierra la sesion de la app; resembrar = volver a entrar.
+- 2026-11-26: Modo demo para tutoriales: worktree aparte (ruta corta, p. ej. C:\cav-demo) + rama demo/tutorial; bandera BuildConfig.USE_EMULATORS solo en debug (-PdemoEmuladores=true); release siempre a produccion. Si las reglas exigen sign_in_provider google.com, en emulador usar GoogleAuthProvider.getCredential(json falso) y pre-crear el usuario con accounts:batchCreate (Bearer owner).
+- 2026-11-26: El emulador de Firestore carga reglas por project ID: arrancarlo con el mismo ID de google-services.json.
+- 2026-11-26: Para archivos de codigo grandes usar Write, no heredoc en Bash (rompe comillas y backticks).
