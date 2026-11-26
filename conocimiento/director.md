@@ -17,3 +17,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: tutoriales de apps = grabar app real en emulador (adb screenrecord por escena, show_touches, modo demo SystemUI) contra emuladores locales; voz edge-tts es-CO-SalomeNeural (gratis); montaje ffmpeg+ASS. Grabar con 1 agente toma ~2.5 h: pedir NOTAS.md en archivo porque el reporte final puede perderse.
 - 2026-11-26: pedir al grabador que revise TODAS las hojas; quedaron 3 escenas con imagen distinta a la voz (E17, E18, E20 DinoTask).
 - 2026-11-26: tutoriales de apps en serie (Dino -> Clase -> Cario -> Tode), plan y estado en Documents\01 Proyectos IA\_notas\tutoriales-apps.md; un sonidista solo hace la cama ambiente en ~13 min.
+- 2026-11-26: Carlos prefiere su voz clonada (VoiceStudio) sobre las TTS; Brian (edge-tts en-US-BrianMultilingualNeural) es la alternativa gratis rapida. Tutorial con su voz: script reanudable montaje\todo_carlos.sh (~2-2,5 h).
