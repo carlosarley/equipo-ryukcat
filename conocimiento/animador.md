@@ -14,3 +14,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Medir el ancho real del texto antes de fijar el ancho de su burbuja (clip-path inset(0) lo corta).
 - 2026-11-24: Ronda de arreglos con agente nuevo leyendo archivos: rapida y barata (~5 min). Funciona; repetir el patron.
 - 2026-11-26: boxblur falla si el radio >= mitad de la altura del recorte (usar 40:4:20:4 en bandas bajas). Los campos cambian de altura al cerrar el teclado: revisar difuminados en varios instantes.
+- 2026-11-26: Los segundos de origen de un concepto del creativo son estimados: sacar hoja de contacto con drawtext de la hora antes de fijar cortes.
+- 2026-11-26: Textos como pills PNG de PIL + overlay enable=between(t,a,b) dan control exacto de beat y zona segura sin depender de ASS.

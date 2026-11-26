@@ -10,3 +10,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: Voz mono duplicada a estereo mide +3 LU en ebur128: medir voz y cama en el mismo formato antes de calcular "LU por debajo".
 - 2026-11-26: Cama de fondo para video largo: buscar en Openverse (Freesound CC0) grabaciones largas y estables (LRA ~1 LU) y usar un recorte continuo sin bucle. Tutorial DinoTask: voz -16 LUFS, cama ~-39 LUFS con ducking (sidechaincompress ratio 4, 80/500 ms); script reutilizable C:\Dinotask\tutorial\montaje\ambiente.py.
 - 2026-11-26: `python -I` no ve numpy del user site: usarlo solo para scripts que leen datos descargados.
+- 2026-11-26: Openverse puede dar 429 (Cloudflare) por ráfagas durante >15 min; no cambiar User-Agent: avisar al director o sintetizar. Plan B usado: música y SFX sintetizados con numpy (ritmo.py de DinoTask).
+- 2026-11-26: el paquete pip `earshot` 1.2.2 es un detector de voz, NO la herramienta de sonido del equipo.
+- 2026-11-26: Tutoriales: Carlos prefiere música animada tipo TikTok + whoosh en cortes, pop en títulos y moneda/tadá en premios; NO ambiente. Promo 15 s: -14 LUFS, silencio seco de 0,25 s antes del cierre funciona como suspenso.
