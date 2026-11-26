@@ -8,3 +8,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Para leer un sitio entero: buscar primero /llms.txt o sitemap (indice completo con 1 lectura); si el sitio se bloquea, pedir permiso de red y descargar con script en vez de pagar pagina por pagina.
 - 2026-11-24: Para identidad de marca, revisar git log de los CSS: puede haber cambios de paleta revertidos; usar siempre el HEAD actual.
 - 2026-11-25: DinoTask: los textos de la app viven en assets/locales/es.json (no en locales/).
+- 2026-11-26: adb no esta en PATH: C:\AndroidSdk\platform-toolsdb.exe. El java del PATH es JDK 25; usar JAVA_HOME (21).

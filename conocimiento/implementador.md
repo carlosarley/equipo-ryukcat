@@ -6,3 +6,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: probar migraciones con 'npx supabase start -x edge-runtime,studio,realtime,storage-api' + 'supabase test db'; pglast solo valida sintaxis (no detecta recursion RLS 42P17).
 - 2026-11-25: grant por columna rompe select * del cliente: mover el secreto a otra tabla. Triggers de proteccion SECURITY INVOKER.
 - 2026-11-25: Edit/Write exigen Read previo; scripts con regex o comillas van en archivo con Write, no en heredoc.
+- 2026-11-26: emulador RTDB solo aplica reglas al namespace por defecto; declarar database como lista con ambas instance (demo-x y <proyecto>-default-rtdb).
+- 2026-11-26: borrar cuentas del Auth emulator cierra la sesion de la app; resembrar = volver a entrar.

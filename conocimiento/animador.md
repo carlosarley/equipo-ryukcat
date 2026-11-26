@@ -13,3 +13,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-24: Un push de camara con scale desde el centro saca de la zona segura los textos pegados al margen; anclar transform-origin en el margen.
 - 2026-11-24: Medir el ancho real del texto antes de fijar el ancho de su burbuja (clip-path inset(0) lo corta).
 - 2026-11-24: Ronda de arreglos con agente nuevo leyendo archivos: rapida y barata (~5 min). Funciona; repetir el patron.
+- 2026-11-26: boxblur falla si el radio >= mitad de la altura del recorte (usar 40:4:20:4 en bandas bajas). Los campos cambian de altura al cerrar el teclado: revisar difuminados en varios instantes.

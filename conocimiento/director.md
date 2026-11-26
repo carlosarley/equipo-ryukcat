@@ -14,3 +14,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: Supabase CLI en agente pide --yes para db push y functions deploy en prod: pedir confirmacion explicita a Carlos antes; respaldar con 'db dump --linked' (datos y esquema) a ~/.secrets/<app>/respaldos.
 - 2026-11-25: antes de commitear, revisar git status: si los cambios del agente se mezclan con trabajo sin commit de Carlos en los mismos archivos, no commitear y avisar.
 - 2026-11-25: Router ETB Nokia G-2425G-A (192.168.0.1): entrar con Playwright (login cifra en JS). Guardar UN cambio por vez: si se mandan varios juntos el router ignora todos. MU-MIMO bloqueado por ETB.
+- 2026-11-26: tutoriales de apps = grabar app real en emulador (adb screenrecord por escena, show_touches, modo demo SystemUI) contra emuladores locales; voz edge-tts es-CO-SalomeNeural (gratis); montaje ffmpeg+ASS. Grabar con 1 agente toma ~2.5 h: pedir NOTAS.md en archivo porque el reporte final puede perderse.
+- 2026-11-26: pedir al grabador que revise TODAS las hojas; quedaron 3 escenas con imagen distinta a la voz (E17, E18, E20 DinoTask).
