@@ -22,3 +22,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: Entregables de video: copiar finales a Documents\03 Marketing\<App>\Videos\<Tipo>\ con nombre '<App> - <Tipo> - <Formato>.mp4' + LEEME.txt; trabajo en <app>\tutorial\, viejos en versiones-anteriores\ (pedido de Carlos).
 - 2026-11-26: Ante un fallo en el celular de Carlos, pedir USB + adb desde el primer intento en vez de adivinar (Tode Pro: 3 rondas perdidas).
 - 2026-11-26: Cerrar SIEMPRE el emulador de Android (adb emu kill) apenas termine la grabacion: quedo abierto (3 GB) junto a VoiceStudio (3,7 GB) y Claude Code mato los procesos de fondo por falta de memoria.
+- 2026-11-27: Tutorial de app = lector (mapa + qué ocultar) → guionista → implementador (backend local + seed demo + grabar, mismo agente con SendMessage) → voz (voz_carlos.py, VoiceStudio en 127.0.0.1:3900, 406 en GET = vivo) → animador (reusar montaje de Clase). Montar en paralelo con la voz.

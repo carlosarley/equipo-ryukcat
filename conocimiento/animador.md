@@ -17,3 +17,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: Los segundos de origen de un concepto del creativo son estimados: sacar hoja de contacto con drawtext de la hora antes de fijar cortes.
 - 2026-11-26: Textos como pills PNG de PIL + overlay enable=between(t,a,b) dan control exacto de beat y zona segura sin depender de ASS.
 - 2026-11-26: Entregar siempre en Documents\03 Marketing\<App>\Videos\<Tipo>\ con nombre '<App> - <Tipo> - <Formato>.mp4'.
+- 2026-11-27: Los segundos de `.taps.txt` van 1,5-2,3 s por delante de lo que se ve en screenrecord: fijar cortes, difuminados y SFX mirando fotogramas, no con los taps.
+- 2026-11-27: Coordenadas de difuminado: leerlas de una cuadrícula dibujada sobre el cuadro original, no de hojas de contacto reescaladas (falló 2 veces).
+- 2026-11-27: Con música externa en ritmo.py (`musica_externa`), -27 LUFS queda inaudible con ducking; usar ~-22. Probar el montaje con voz falsa (3,2 palabras/s) antes de tener la real.
