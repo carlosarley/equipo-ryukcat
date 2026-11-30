@@ -27,3 +27,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-29: Antes de grabar, comprobar en la pantalla real que cada dato/funcion del guion exista (nivel, calificacion, botones); ajustar narracion antes de generar la voz.
 - 2026-11-30: Remotion: Sequence anidada usa el frame GLOBAL en from (OffthreadVideo salia negro). render --scale exige dimensiones enteras (0.25/0.5 si, 0.33 no); preview a 0.25 revisa todo en ~1,5 min.
 - 2026-11-30: Capturas Playwright de webs con animacion al scroll: hacer scroll lento por la seccion antes de capturar. Si se altera texto del DOM para ocultar algo, avisar a Carlos (es su copy real).
+- 2026-11-30: Promo 15s nuevo = copiar render.py de C:\Dinotask\tutorial\promo\v2 como base (celular 3D, transiciones) y cambiar solo tomas, textos y tarjeta: sale en una sesion. Cada app con su propia musica sintetizada (no reusar el tema infantil de DinoTask).
+- 2026-11-30: Tapar una linea que aparece a mitad de toma: hallar el cuadro exacto por diferencia de pixeles; mirar 1 cuadro/s deja colar texto. Extraer cada tramo de un clip a su propia carpeta de cuadros.
