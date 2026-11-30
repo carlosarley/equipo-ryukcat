@@ -25,3 +25,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-29: Probar un pipeline copiado con voz falsa (silencio de palabras/3,2 s) antes de gastar horas en la voz real.
 - 2026-11-29: Emulador: imagen ilustrada como camara con -camera-back/-camera-front "imagefile:C:\ruta_sin_espacios.jpg" (ML Kit la acepta). adb input text no escribe tildes y autocapitaliza tras coma: redactar textos sin tildes ni comas.
 - 2026-11-29: Antes de grabar, comprobar en la pantalla real que cada dato/funcion del guion exista (nivel, calificacion, botones); ajustar narracion antes de generar la voz.
+- 2026-11-30: Remotion: Sequence anidada usa el frame GLOBAL en from (OffthreadVideo salia negro). render --scale exige dimensiones enteras (0.25/0.5 si, 0.33 no); preview a 0.25 revisa todo en ~1,5 min.
+- 2026-11-30: Capturas Playwright de webs con animacion al scroll: hacer scroll lento por la seccion antes de capturar. Si se altera texto del DOM para ocultar algo, avisar a Carlos (es su copy real).
