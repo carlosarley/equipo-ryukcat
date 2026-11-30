@@ -26,3 +26,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-29: Carlos pide liberar memoria SIEMPRE: al terminar cada fase cerrar lo que ya no se usa (gradlew --stop + daemon Kotlin tras compilar, VoiceStudio tras la voz, emulador/Supabase/Docker al terminar de grabar). No correr emulador y VoiceStudio a la vez.
 - 2026-11-29: Promo RyukCat: Carlos decide sin precios, sin testimonios, sin 'Google Play' y sin decir 'IA' (el bot de la web no usa IA). Falta ~/.claude/youtube/voice.md.
 - 2026-11-29: Tutorial de app: 1 animador graba las dos apps reanudandolo con SendMessage (reutiliza scripts); voz+montaje con un animador nuevo. Corregir narracion.json con lo grabado ANTES de la voz.
+- 2026-11-30 (novedad): Claude Code ahora permite tareas programadas de hasta 30 dias y skills desde servidores MCP (beta).
