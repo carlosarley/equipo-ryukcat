@@ -20,3 +20,8 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-27: Los segundos de `.taps.txt` van 1,5-2,3 s por delante de lo que se ve en screenrecord: fijar cortes, difuminados y SFX mirando fotogramas, no con los taps.
 - 2026-11-27: Coordenadas de difuminado: leerlas de una cuadrícula dibujada sobre el cuadro original, no de hojas de contacto reescaladas (falló 2 veces).
 - 2026-11-27: Con música externa en ritmo.py (`musica_externa`), -27 LUFS queda inaudible con ducking; usar ~-22. Probar el montaje con voz falsa (3,2 palabras/s) antes de tener la real.
+- 2026-11-29: Voz clonada ~4-5 min por escena de 20 s (tutorial de 17 escenas ≈ 70 min). Detectar colas cortadas sin escuchar: energia ultimos 60 ms ≤48 dB vs 70 dB de habla (colas.py de Tode).
+- 2026-11-29: Tapar con color liso bajo overlays oscuros (recorridos, dialogos) deja un rectangulo brillante: ahi difuminar.
+- 2026-11-29: Probar un pipeline copiado con voz falsa (silencio de palabras/3,2 s) antes de gastar horas en la voz real.
+- 2026-11-29: Emulador: imagen ilustrada como camara con -camera-back/-camera-front "imagefile:C:\ruta_sin_espacios.jpg" (ML Kit la acepta). adb input text no escribe tildes y autocapitaliza tras coma: redactar textos sin tildes ni comas.
+- 2026-11-29: Antes de grabar, comprobar en la pantalla real que cada dato/funcion del guion exista (nivel, calificacion, botones); ajustar narracion antes de generar la voz.

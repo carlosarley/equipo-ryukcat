@@ -23,3 +23,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: Ante un fallo en el celular de Carlos, pedir USB + adb desde el primer intento en vez de adivinar (Tode Pro: 3 rondas perdidas).
 - 2026-11-26: Cerrar SIEMPRE el emulador de Android (adb emu kill) apenas termine la grabacion: quedo abierto (3 GB) junto a VoiceStudio (3,7 GB) y Claude Code mato los procesos de fondo por falta de memoria.
 - 2026-11-27: Tutorial de app = lector (mapa + qué ocultar) → guionista → implementador (backend local + seed demo + grabar, mismo agente con SendMessage) → voz (voz_carlos.py, VoiceStudio en 127.0.0.1:3900, 406 en GET = vivo) → animador (reusar montaje de Clase). Montar en paralelo con la voz.
+- 2026-11-29: Carlos pide liberar memoria SIEMPRE: al terminar cada fase cerrar lo que ya no se usa (gradlew --stop + daemon Kotlin tras compilar, VoiceStudio tras la voz, emulador/Supabase/Docker al terminar de grabar). No correr emulador y VoiceStudio a la vez.
+- 2026-11-29: Promo RyukCat: Carlos decide sin precios, sin testimonios, sin 'Google Play' y sin decir 'IA' (el bot de la web no usa IA). Falta ~/.claude/youtube/voice.md.
+- 2026-11-29: Tutorial de app: 1 animador graba las dos apps reanudandolo con SendMessage (reutiliza scripts); voz+montaje con un animador nuevo. Corregir narracion.json con lo grabado ANTES de la voz.

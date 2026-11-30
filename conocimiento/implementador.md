@@ -14,3 +14,5 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: Google Sign-In que elige cuenta y no hace nada / codigo 10: leer la firma REAL del APK instalado (adb pull base.apk + apksigner verify --print-certs) y registrar ese SHA-1/256 en Firebase; no confiar en lo copiado de Play Console (Tode Pro: se registraron 2 llaves equivocadas antes).
 - 2026-11-27: Git Bash + adb: rutas `/sdcard/...` necesitan `MSYS_NO_PATHCONV=1`. AVD Pixel_9 con 2 GB se congela con apps KMP: arrancar con `-memory 3584`.
 - 2026-11-27: Cario para grabar demo: `npx supabase start -x studio,imgproxy,vector,logflare,mailpit` + `supabase/demo/reiniciar-demo.sh`; build `-Plocal`. Pico y placa es preferencia local (pm clear lo resetea).
+- 2026-11-29: Tode demo local: reiniciar-demo.sh [--con-solicitud] [--pro]; gradle -Plocal :composeApp:assembleCustomerDebug/assembleProviderDebug -> co.tode.app.dev / co.tode.pro.dev. Si /functions/v1 da 503: docker start supabase_edge_runtime_tode.
+- 2026-11-29: Tode: Kotlin y build.gradle.kts en CRLF en git; editar con newline='' y revisar git diff --stat.
