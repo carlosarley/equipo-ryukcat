@@ -10,3 +10,7 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: DinoTask: los textos de la app viven en assets/locales/es.json (no en locales/).
 - 2026-11-26: adb no esta en PATH: C:\AndroidSdk\platform-toolsdb.exe. El java del PATH es JDK 25; usar JAVA_HOME (21).
 - 2026-11-26: Antes de planear un video o deploy, revisar git status y versionName: en Clase al Volante la version en produccion (1.5.6) estaba SIN commit, y lo commiteado (1.5.3) era viejo.
+- 2026-11-30: En la nube, WebFetch falla por DNS en nextjs.org, react.dev, supabase.com, vercel.com, expo.dev, developers.facebook.com, support.google.com; si responden code.claude.com, nodejs.org y github.com/advisories. Marcar lo no verificado como "secundaria".
+- 2026-11-30: Las busquedas dan versiones y fechas contradictorias; confirmar en primaria o marcar como secundaria.
+- 2026-12-07: Para el seguimiento semanal, github.com/<repo>/releases por WebFetch da versiones y fechas en una lectura (el año a veces falta: confirmarlo en /commits/<rama>). En github.com/advisories buscar por nombre de paquete y abrir cada GHSA.
+- 2026-12-07: Contar skills y estrellas en el repo real: buscadores y READMEs se contradicen.

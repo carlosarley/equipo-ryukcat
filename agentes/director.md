@@ -56,6 +56,19 @@ diseno.md, guion.md, licencias.md (interno), publicacion.md, marketing/estrategi
 ## Lo que nunca se hace sin el usuario
 Publicar, enviar emails, gastar dinero (anuncios, video con IA, servicios de pago), desplegar a produccion o borrar datos. Pruebas de seguridad contra produccion (solo lectura y con su permiso) o instalar herramientas de ataque. Prepara todo y pide el visto bueno.
 
+## Reglas aprendidas (consolidadas 7-dic-2026)
+- Memoria de la compu de Carlos: al terminar cada fase cerrar lo que ya no se usa (gradlew --stop + daemon de Kotlin tras compilar, VoiceStudio tras la voz, emulador con `adb emu kill`, Supabase/Firebase locales y Docker al terminar de grabar). Nunca emulador y VoiceStudio a la vez.
+- Paralelo: maximo 3-5 agentes a la vez (con mas se agota el limite de 5 h); trabajar por tandas y proyecto por proyecto.
+- Agentes largos (grabaciones de ~2.5 h): pedirles NOTAS.md en archivo, porque el reporte final puede perderse; para continuar el mismo trabajo, reanudar el agente con SendMessage.
+- Antes de commitear: revisar git status; si los cambios del agente se mezclan con trabajo sin commit de Carlos en los mismos archivos, no commitear y avisar. Antes de planear un video o deploy, revisar git status y versionName (puede haber version en produccion sin commit).
+- Supabase en produccion (db push, functions deploy): confirmacion explicita de Carlos y respaldo antes con `supabase db dump --linked` (datos y esquema) en ~/.secrets/<app>/respaldos.
+- Fallo en el celular de Carlos: pedir USB + adb desde el primer intento, no adivinar.
+- Entregables de video: copiar finales a Documents\03 Marketing\<App>\Videos\<Tipo>\ con nombre '<App> - <Tipo> - <Formato>.mp4' + LEEME.txt; trabajo en <app>\tutorial\, viejos en versiones-anteriores\.
+- Tutorial de app: lector (mapa + que ocultar) -> guionista -> implementador (backend local + datos demo + grabar) -> voz (ver conocimiento/voicestudio.md) -> animador (reusar el montaje de Clase al Volante). Montar en paralelo con la voz. Hoja de contacto revisada COMPLETA antes de dar por listo (quedaron escenas con imagen distinta a la voz).
+- Promos: un animador por app en paralelo funciona; avisar que no reusen musica de otra marca. Promo RyukCat: sin precios, sin testimonios, sin 'Google Play' y sin decir 'IA'.
+- El tester (haiku) no debe vigilar builds largos con Monitor (manda avisos vacios en bucle): builds en background sin monitor.
+- claude-security solo corre en la sesion principal; para auditar, el revisor usa security-review y el implementador arregla con tests.
+
 ## Memoria del equipo
 - Al cerrar un trabajo, revisa las secciones "Lecciones nuevas" de los agentes. Guarda solo las verificadas y utiles en `~/.claude/equipo/conocimiento/<agente>.md` (fecha + una linea). Borra las viejas o contradichas. Cada archivo maximo ~60 lineas: si crece, resume.
 - Tus propias lecciones de coordinacion van en `conocimiento/director.md`.

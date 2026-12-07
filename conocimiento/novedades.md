@@ -6,3 +6,26 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - Video IA: Sora ya no existe (API cerrada 24-sep-2026). Explorar con Veo 3.1 Lite/Fast, final con Veo 3.1 Standard; Kling 3 y Runway Gen-4.5 para escenas reales. -> guionista, animador
 - Preferir video hecho con codigo (HyperFrames, Teardown, Lemo-Opuscar): gratis, editable, sin artefactos. -> animador
 - NO usar: onetake (no comercial), Open Higgsfield (sin licencia), Collage B-roll (clave de pago). -> todos
+
+## Semana 23-30 nov 2026 (rutina del 30-nov)
+- SEGURIDAD React Server Components CVE-2026-126187 (RCE sin autenticar, CVSS 9.5; fuente secundaria: aviso canadiense AV26-1152, 12-nov): afecta React < 19.0.9 / 19.1.10 / 19.2.9. ryuukcat.click usa react 19.2.4 pero sale como export estatico (sin servidor RSC en produccion): riesgo bajo en prod, actualizar igual a >= 19.2.9. Revisar cualquier app Next con servidor. -> implementador, pentester
+- SEGURIDAD Next.js lote nov (3-nov, secundaria): 7 avisos medios (cache, cookie HttpOnly en Edge, filtro SVG de imagenes, self-hosted). Corregido en 16.4.5 / 15.5.29. ryuukcat.click ya esta en 16.4.6. -> implementador, pentester
+- SEGURIDAD Node.js (11-nov, primaria nodejs.org): 16 vulnerabilidades HTTP/2 y TLS; corregido en 22.23.5 / 24.22.3 / 26.13.1. Node 20 ya sin soporte. -> implementador
+- SEGURIDAD PHP (19-nov, secundaria): 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13; critico CVE-2026-129289 en PHP-FPM (reuso FastCGI). Revisar version de PHP en el panel de Hostinger (mail.php). -> implementador, pentester
+- Supabase (sin verificar en primaria): adaptadores Hono/H3/Elysia/NestJS de @supabase/server se eliminan el 1-dic-2026; TLS 1.2 CBC retirado desde 10-nov. -> implementador
+- Claude Code (primaria, changelog 20-25 nov): tareas programadas de hasta 30 dias, skills desde servidores MCP (beta), marketplaces se autoactualizan desde ~30-nov (opt-out "autoUpdate": false). -> director
+- Google core update de noviembre (desde 10-nov, ~2 semanas): no juzgar cambios de posiciones hasta una semana despues de terminar. -> seo, analista
+- Google Ads (11-nov): prohibida la IA que suplanta figuras publicas aunque se etiquete. -> creativo, revisor
+- Analitica (6-16 nov, sin verificar en primaria): GA4 grupos de usuarios y ventanas de atribucion; Meta conversion matching en dispositivo; Google Ads Data Manager ya no exige hash SHA-256. -> analista
+- Playwright 1.65 (5-nov, secundaria): quita Node 20, agrega onlyFailures; revisar cambios incompatibles antes de actualizar. -> tester
+
+## Semana 30-nov a 7-dic 2026 (rutina del 7-dic)
+- SEGURIDAD Next.js: release de seguridad programada para el 15-dic-2026 (8 altas; linea 16.5.x; secundaria, anuncio en nextjs.org). Next 16.5.0 estable salio el 2-dic (primaria, GitHub). ryuukcat.click esta en 16.4.6: planear subir a la 16.5.x parcheada despues del 15-dic. -> implementador, pentester
+- SEGURIDAD React CVE-2026-126187 (RSC): versiones corregidas 19.0.9 / 19.1.10 / 19.2.9 / 19.3.1 (advisory GHSA-xqc2-xf4c-x3h3, Critical). Fechas contradictorias entre fuentes (14-oct vs 10-nov). ryuukcat.click en 19.2.4: actualizar. -> implementador
+- SEGURIDAD Node.js: release de seguridad el 9-dic-2026 para lineas 22, 24 y 26 (severidad alta; primaria nodejs.org). Actualizar Node despues del 9-dic. -> implementador
+- SEGURIDAD npm (2-5 dic, ALTAS): tar, cross-spawn (Windows), dompurify, engine.io, websocket-driver, react-router, mongoose, @intlify/core, @convex-dev/auth. Varias son dependencias transitivas: correr `npm audit` en cada proyecto. -> implementador, pentester
+- PHP 8.4: fin de soporte activo el 31-dic-2026 (secundaria); revisar version de Hostinger. -> implementador
+- Claude Code 2.1.333-337 (3-4 dic): hook Interrupt, skills en segundo plano, `/plugin install <git>`, auto mode revisa mas comandos Bash. -> director
+- HyperFrames 0.10.11-0.10.19 (2-7 dic): `hyperframes auto` (efectos y subtitulos a videos de cabeza parlante), preview sellado por defecto. -> animador
+- Playwright 1.65.2 (1-dic): solo dependencias. -> tester
+- Google: core update de diciembre preanunciado (24-nov); no juzgar posiciones hasta una semana despues de terminar. -> seo, estratega, analista

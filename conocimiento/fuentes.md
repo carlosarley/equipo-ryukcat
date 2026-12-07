@@ -2,6 +2,7 @@
 
 Lo usa la rutina semanal (rutinas/aprendizaje-semanal.md) y cualquier agente que necesite verificar algo. Solo fuentes primarias: documentacion oficial, changelogs, blogs oficiales, releases de GitHub, avisos de seguridad. Blogs de terceros solo como pista, nunca como fuente final.
 Cada agente puede proponer en sus "Lecciones nuevas" una fuente para agregar aqui.
+En la nube muchos dominios oficiales no abren (nextjs.org, react.dev, supabase.com, vercel.com, expo.dev, php.net, developers.facebook.com, support.google.com): usar sus paginas de releases en GitHub (github.com/vercel/next.js/releases, github.com/facebook/react/releases, github.com/supabase/*, github.com/expo/expo/releases, github.com/php/php-src/releases) y github.com/advisories por paquete; lo demas por busqueda, marcado como secundaria.
 
 | Agente | Que vigilar | Fuentes |
 |---|---|---|
