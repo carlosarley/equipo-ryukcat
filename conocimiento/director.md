@@ -10,3 +10,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-26: tutoriales de apps en serie (Dino -> Clase -> Cario -> Tode), plan y estado en Documents\01 Proyectos IA\_notas\tutoriales-apps.md; un sonidista solo hace la cama ambiente en ~13 min.
 - 2026-12-05: Si un .txt del Bloc de notas esta vacio en disco, el texto suele estar en pestanas sin guardar: %LOCALAPPDATA%\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\LocalState\TabState\*.bin (UTF-16). Elegir la pestana que encaje con los videos, no la primera.
 - 2026-11-30 (novedad): Claude Code ahora permite tareas programadas de hasta 30 dias y skills desde servidores MCP (beta).
+- 2026-12-07 (novedad): Claude Code agrega hook Interrupt, skills en segundo plano y /plugin install <git>.

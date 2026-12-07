@@ -17,3 +17,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-30: Remotion: Sequence anidada usa el frame GLOBAL en from (OffthreadVideo salia negro). render --scale exige dimensiones enteras (0.25/0.5 si, 0.33 no); preview a 0.25 revisa todo en ~1,5 min.
 - 2026-11-30: Capturas Playwright de webs con animacion al scroll: hacer scroll lento por la seccion antes de capturar. Si se altera texto del DOM para ocultar algo, avisar a Carlos (es su copy real).
 - 2026-11-30: Promo 15s nuevo = copiar render.py de C:\Dinotask\tutorial\promo\v2 como base (celular 3D, transiciones) y cambiar solo tomas, textos y tarjeta: sale en una sesion. Cada app con su propia musica sintetizada (no reusar el tema infantil de DinoTask).
+- 2026-12-07 (novedad): HyperFrames 0.10.19 trae 'hyperframes auto' (efectos y subtitulos automaticos para videos de cabeza parlante) y preview sellado por defecto.

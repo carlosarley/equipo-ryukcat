@@ -18,3 +18,14 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - Google Ads (11-nov): prohibida la IA que suplanta figuras publicas aunque se etiquete. -> creativo, revisor
 - Analitica (6-16 nov, sin verificar en primaria): GA4 grupos de usuarios y ventanas de atribucion; Meta conversion matching en dispositivo; Google Ads Data Manager ya no exige hash SHA-256. -> analista
 - Playwright 1.65 (5-nov, secundaria): quita Node 20, agrega onlyFailures; revisar cambios incompatibles antes de actualizar. -> tester
+
+## Semana 30-nov a 7-dic 2026 (rutina del 7-dic)
+- SEGURIDAD Next.js: release de seguridad programada para el 15-dic-2026 (8 altas; linea 16.5.x; secundaria, anuncio en nextjs.org). Next 16.5.0 estable salio el 2-dic (primaria, GitHub). ryuukcat.click esta en 16.4.6: planear subir a la 16.5.x parcheada despues del 15-dic. -> implementador, pentester
+- SEGURIDAD React CVE-2026-126187 (RSC): versiones corregidas 19.0.9 / 19.1.10 / 19.2.9 / 19.3.1 (advisory GHSA-xqc2-xf4c-x3h3, Critical). Fechas contradictorias entre fuentes (14-oct vs 10-nov). ryuukcat.click en 19.2.4: actualizar. -> implementador
+- SEGURIDAD Node.js: release de seguridad el 9-dic-2026 para lineas 22, 24 y 26 (severidad alta; primaria nodejs.org). Actualizar Node despues del 9-dic. -> implementador
+- SEGURIDAD npm (2-5 dic, ALTAS): tar, cross-spawn (Windows), dompurify, engine.io, websocket-driver, react-router, mongoose, @intlify/core, @convex-dev/auth. Varias son dependencias transitivas: correr `npm audit` en cada proyecto. -> implementador, pentester
+- PHP 8.4: fin de soporte activo el 31-dic-2026 (secundaria); revisar version de Hostinger. -> implementador
+- Claude Code 2.1.333-337 (3-4 dic): hook Interrupt, skills en segundo plano, `/plugin install <git>`, auto mode revisa mas comandos Bash. -> director
+- HyperFrames 0.10.11-0.10.19 (2-7 dic): `hyperframes auto` (efectos y subtitulos a videos de cabeza parlante), preview sellado por defecto. -> animador
+- Playwright 1.65.2 (1-dic): solo dependencias. -> tester
+- Google: core update de diciembre preanunciado (24-nov); no juzgar posiciones hasta una semana despues de terminar. -> seo, estratega, analista
