@@ -14,6 +14,9 @@ find "$REPO/agentes" -name '*.md' | while read -r f; do ln -sf "$f" "$A/$(basena
 # Skills externas del equipo (skills.txt)
 bash "$REPO/instalar-skills.sh" | grep -v "^ok " || true
 
+# Skills propias del equipo (skills-propias/)
+for d in "$REPO"/skills-propias/*/; do [ -f "$d/SKILL.md" ] && { rm -rf "$HOME/.claude/skills/$(basename "$d")"; cp -r "$d" "$HOME/.claude/skills/"; }; done
+
 # CLAUDE.md global: instrucciones generales (CLAUDE-global.md) + reglas del equipo, reemplazando versiones anteriores
 CM="$HOME/.claude/CLAUDE.md"; touch "$CM"
 python3 - "$CM" "$REPO/CLAUDE-global.md" "$REPO/CLAUDE-equipo.md" <<'PY2'

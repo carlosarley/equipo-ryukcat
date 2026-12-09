@@ -36,6 +36,11 @@ Get-Content (Join-Path $Repo "skills.txt") | Where-Object { $_ -notmatch '^\s*(#
 }
 Remove-Item $Tmp -Recurse -Force
 
+# 3b. Skills propias del equipo (skills-propias/)
+$Own = Join-Path $Repo "skills-propias"
+if (Test-Path $Own) { Get-ChildItem -Path $Own -Directory | ForEach-Object {
+  $to = Join-Path $Skills $_.Name; if (Test-Path $to) { Remove-Item $to -Recurse -Force }; Copy-Item $_.FullName $to -Recurse } }
+
 # 4. CLAUDE.md global: instrucciones generales + reglas del equipo (reemplaza versiones anteriores)
 $CM = Join-Path $Claude "CLAUDE.md"
 $global = Get-Content (Join-Path $Repo "CLAUDE-global.md") -Raw -Encoding UTF8

@@ -1,6 +1,6 @@
 # Equipo RyukCat
 
-Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desarrollo, contenido, marketing y publicidad, repartidos por modelo para ahorrar creditos, que aprenden de cada trabajo y de las novedades del sector.
+Equipo de agentes de Claude Code: un director (Opus) y 17 especialistas en desarrollo, contenido, marketing y publicidad, repartidos por modelo para ahorrar creditos, que aprenden de cada trabajo y de las novedades del sector.
 
 | Agente | Modelo | Rol |
 |---|---|---|
@@ -10,6 +10,7 @@ Equipo de agentes de Claude Code: un director (Opus) y 15 especialistas en desar
 | publicador | Haiku | Titulo, miniatura, SEO, capitulos, shorts. |
 | guionista | Sonnet | Ideas, ganchos y guiones en tu voz. |
 | implementador | Sonnet | Codigo, web, video con codigo, Blender. |
+| realizador | Sonnet | Animacion con historia o estilo, render final y jurado de video (skill animacion-en-codigo). |
 | sonidista | Sonnet | Efectos, musica y mezcla con grabaciones reales. |
 | revisor | Sonnet | Control de calidad final. Nunca edita. |
 | pentester | Sonnet | Hacker etico: ataca nuestras apps con prueba de concepto; luego re-test. |
@@ -41,6 +42,7 @@ Sin `--director`, usalo solo cuando quieras con `claude --agent director`.
 
 ## Skills y plugins
 - Skills externas: lista en `skills.txt` (marketingskills, claude-ads, Vercel, Supabase, superpowers). `instalar.sh` las instala; para agregar una, sumala a la lista con su repo.
+- Skills propias: carpeta `skills-propias/` (p. ej. `animacion-en-codigo`). Los instaladores las copian a `~/.claude/skills`.
 - Plugins del catalogo (se instalan desde claude.ai): claude-security, Backend Design.
 
 ## Estructura

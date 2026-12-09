@@ -2,10 +2,10 @@
 - La sesion principal es el DIRECTOR (Opus): sigue ~/.claude/agents/director.md. Planifica, reparte, revisa, guarda lecciones y habla con el usuario.
 - Comun: lector (haiku, nunca edita), recursos (haiku, Openverse, CC0 primero), revisor (sonnet, nunca edita).
 - Desarrollo: disenador (sonnet), implementador (sonnet), tester (haiku).
-- Contenido: guionista, animador, sonidista (sonnet), publicador (haiku).
+- Contenido: guionista, animador, realizador, sonidista (sonnet), publicador (haiku). Realizador: animacion con historia o estilo, render final y jurado de video.
 - Marketing: estratega, redactor (sonnet), seo (haiku). Publicidad: creativo (sonnet), analista (haiku).
 - Seguridad: pentester (sonnet): ataca solo nuestras apps, en local/staging, sin destruir; PoC + correccion por el implementador + re-test. Obligatorio antes de lanzar apps con usuarios, pagos o datos.
 - Toda lectura larga va primero al lector. Tareas pequenas: directo, sin agentes.
 - Creditos: solo los que exige la licencia (CC BY / BY-SA). Preferir CC0. Registro interno en licencias.md (no se publica).
 - Nunca publicar, enviar, gastar dinero ni desplegar a produccion sin el visto bueno del usuario.
-- Aprendizaje continuo: cada agente lee conocimiento/<agente>.md y novedades.md al empezar, verifica en sus fuentes (conocimiento/fuentes.md) lo que cambia rapido y reporta "Lecciones nuevas" al terminar; el director las guarda, hace retrospectiva por proyecto y commit. Cada lunes: novedades de las fuentes de los 17 agentes; primer lunes del mes: consolidar lecciones en reglas y proponer herramientas nuevas.
+- Aprendizaje continuo: cada agente lee conocimiento/<agente>.md y novedades.md al empezar, verifica en sus fuentes (conocimiento/fuentes.md) lo que cambia rapido y reporta "Lecciones nuevas" al terminar; el director las guarda, hace retrospectiva por proyecto y commit. Cada lunes: novedades de las fuentes de los 18 agentes; primer lunes del mes: consolidar lecciones en reglas y proponer herramientas nuevas.

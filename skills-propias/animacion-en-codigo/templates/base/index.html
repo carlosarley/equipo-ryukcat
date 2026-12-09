@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Animación</title>
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; display: none; gap: 8px; padding: 8px; background: #0009; font: 12px system-ui; color: #fff; align-items: center; }
+  #ui input { flex: 1; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui"><button id="pp">▶</button><input id="sc" type="range" min="0" step="0.001"><span id="tt"></span></div>
+<script type="module">
+  import { clamp, lerp, inv, ease, rng, hash, noise1, spring, pulse, shots, stagger } from './lib.js';
+
+  // ---------- especificación ----------
+  const DUR = 8, FPS = 30, W = 1920, H = 1080;      // vertical para redes: W = 1080, H = 1920
+  const BPM = 120;
+  window.DUR = DUR; window.FPS = FPS; window.SIZE = [W, H];
+
+  const cv = document.getElementById('c');
+  cv.width = W; cv.height = H;
+  const fit = () => { const s = Math.min(innerWidth / W, innerHeight / H); cv.style.width = W * s + 'px'; cv.style.height = H * s + 'px'; };
+  fit(); addEventListener('resize', fit);
+  const ctx = cv.getContext('2d');
+  const PAL = { bg: '#101322', ink: '#f4efe6', acc: '#ff5a4e', acc2: '#ffc62b', mute: '#3a3f5c' };
+
+  // Datos precalculados UNA vez (con semilla): estrellas, partículas, edificios…
+  const R = rng(42);
+  const stars = Array.from({ length: 140 }, () => ({ x: R() * W, y: R() * H * 0.7, r: 0.5 + R() * 1.8, ph: R() * 6.28 }));
+
+  // ---------- planos ----------
+  function fondo(t) {
+    ctx.fillStyle = PAL.bg; ctx.fillRect(0, 0, W, H);
+    for (const s of stars) { ctx.globalAlpha = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * 2 + s.ph)); ctx.fillStyle = PAL.ink; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 7); ctx.fill(); }
+    ctx.globalAlpha = 1;
+  }
+
+  // Plano A (0–2 s): gancho. Un círculo entra con anticipación → estiramiento → aplastamiento → asentamiento.
+  function planoA(t, lt, d) {
+    fondo(t);
+    const k = clamp(lt / 1.1);
+    const y = lerp(-200, H * 0.55, ease.inCubic(Math.min(1, k * 1.15)));
+    const hit = 1.1 / 1.15;                              // instante del impacto
+    const sq = lt > hit ? 1 - 0.35 * Math.exp(-9 * (lt - hit)) * Math.cos(18 * (lt - hit)) : 1 + 0.25 * k;
+    ctx.save(); ctx.translate(W / 2, y); ctx.scale(1 / Math.sqrt(sq), sq);
+    ctx.fillStyle = PAL.acc; ctx.beginPath(); ctx.arc(0, 0, 90, 0, 7); ctx.fill(); ctx.restore();
+  }
+  // Plano B (2–8 s): el momento fuerte a los 2 s y un cierre con micro-movimiento.
+  function planoB(t, lt, d) {
+    fondo(t);
+    const boom = spring(lt, 0, 2.2, 5);
+    for (let i = 0; i < 24; i++) {                       // anillo de partículas deterministas
+      const a = (i / 24) * Math.PI * 2 + hash(i) * 0.2, r = 120 + 520 * ease.outExpo(clamp(lt / 1.4)) * (0.7 + 0.3 * hash(i, 1));
+      ctx.globalAlpha = 1 - clamp((lt - 0.6) / 1.2);
+      ctx.fillStyle = i % 2 ? PAL.acc2 : PAL.acc; ctx.beginPath(); ctx.arc(W / 2 + Math.cos(a) * r, H * 0.55 + Math.sin(a) * r, 10, 0, 7); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    const s = 1 + 0.06 * pulse(t, BPM);
+    ctx.save(); ctx.translate(W / 2, H * 0.55); ctx.scale(boom * s, boom * s);
+    ctx.fillStyle = PAL.acc; ctx.beginPath(); ctx.arc(0, 0, 90, 0, 7); ctx.fill(); ctx.restore();
+    const word = 'HOLA';
+    ctx.font = '700 120px system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    [...word].forEach((ch, i) => {
+      const k = stagger(i, lt, 1.2, 0.08, 0.5);
+      ctx.globalAlpha = k; ctx.fillStyle = PAL.ink;
+      ctx.fillText(ch, W / 2 + (i - 1.5) * 100, H * 0.25 + 40 * (1 - ease.backOut(k)));
+    });
+    ctx.globalAlpha = 1;
+  }
+
+  const scene = shots([[0, planoA], [2, planoB]], DUR);
+
+  // ---------- contrato con el renderizador ----------
+  window.render = async (t) => { ctx.setTransform(1, 0, 0, 1, 0, 0); scene(clamp(t, 0, DUR - 1e-6)); };
+  await document.fonts.ready;
+  window.READY = true;
+
+  // ---------- vista previa (solo en el navegador; no afecta al render) ----------
+  if (!navigator.webdriver) {
+    const ui = document.getElementById('ui'), sc = document.getElementById('sc'), tt = document.getElementById('tt'), pp = document.getElementById('pp');
+    ui.style.display = 'flex'; sc.max = DUR;
+    let t = Number(new URLSearchParams(location.search).get('t') || 0), playing = true, last = performance.now();
+    pp.onclick = () => { playing = !playing; pp.textContent = playing ? '❚❚' : '▶'; };
+    sc.oninput = () => { t = +sc.value; };
+    addEventListener('keydown', (e) => { if (e.code === 'Space') pp.onclick(); if (e.key === '.') t += 1 / FPS; if (e.key === ',') t -= 1 / FPS; });
+    pp.textContent = '❚❚';
+    const loop = (now) => { if (playing) t = (t + (now - last) / 1000) % DUR; last = now; sc.value = t; tt.textContent = t.toFixed(2) + ' s'; window.render(t); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+</script>
+</body>
+</html>
