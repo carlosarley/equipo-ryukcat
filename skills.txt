@@ -1,8 +1,7 @@
 # Skills externas del equipo RyukCat: repo | carpeta dentro del repo | skills (separadas por espacio)
 # Solo se instalan las que no repiten lo que ya tenemos. Revisar licencia antes de agregar.
 coreyhaines31/marketingskills | skills | ab-testing ad-creative ai-seo analytics conversion-tracking copywriting copy-editing cro customer-research emails launch lead-magnets marketing-psychology offers pricing product-marketing social
-AgriciDaniel/claude-ads | . | ads
-AgriciDaniel/claude-ads | skills | ads-audit ads-budget ads-competitor ads-create ads-creative ads-google ads-landing ads-math ads-meta ads-plan ads-report ads-test ads-tiktok ads-youtube
+AgriciDaniel/claude-ads | plugins/paid-ads/skills | ads ads-audit ads-budget ads-competitor ads-create ads-creative ads-google ads-landing ads-math ads-meta ads-plan ads-report ads-test ads-tiktok ads-youtube
 vercel-labs/agent-skills | skills | react-best-practices composition-patterns react-view-transitions deploy-to-vercel vercel-optimize
 supabase/agent-skills | skills | supabase supabase-postgres-best-practices
 obra/superpowers | skills | brainstorming writing-plans executing-plans systematic-debugging test-driven-development verification-before-completion requesting-code-review receiving-code-review
