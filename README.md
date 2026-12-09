@@ -24,6 +24,9 @@ powershell -ExecutionPolicy Bypass -File $HOME\equipo-ryukcat\instalar.ps1
 ```
 Para actualizar: `git -C $HOME\equipo-ryukcat pull` y vuelve a correr `instalar.ps1`.
 
+## Arquitecto: antes de cada proyecto
+Escribe `/arquitecto` (o di "proyecto nuevo"). Te pregunta paso a paso segun lo que vas a hacer (web, app, video, reel, campana, auditoria): por ejemplo en un reel, que tipo de animacion y que estilo; en una app, React o Vue, Expo o Kotlin, backend, pagos. Recomienda, confirma contigo y deja un `PLAN.md` que el equipo ejecuta sin volver a preguntar. Basado en The Architect (MIT) con la linea base de 19 reglas de seguridad.
+
 ## Por que el director es la sesion principal
 En Claude Code los subagentes no pueden lanzar otros subagentes. Si el director fuera un subagente, no podria mandar a nadie. Por eso corre como sesion principal en Opus y los especialistas son sus subagentes.
 

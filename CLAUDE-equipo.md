@@ -5,6 +5,7 @@
 - Contenido: guionista, animador, realizador, sonidista (sonnet), publicador (haiku). Realizador: animacion con historia o estilo, render final y jurado de video.
 - Marketing: estratega, redactor (sonnet), seo (haiku). Publicidad: creativo (sonnet), analista (haiku).
 - Seguridad: pentester (sonnet): ataca solo nuestras apps, en local/staging, sin destruir; PoC + correccion por el implementador + re-test. Obligatorio antes de lanzar apps con usuarios, pagos o datos.
+- Proyecto nuevo o pedido grande y ambiguo: primero la skill `arquitecto` (entrevista -> confirmacion -> PLAN.md), luego el equipo ejecuta el plan.
 - Toda lectura larga va primero al lector. Tareas pequenas: directo, sin agentes.
 - Creditos: solo los que exige la licencia (CC BY / BY-SA). Preferir CC0. Registro interno en licencias.md (no se publica).
 - Nunca publicar, enviar, gastar dinero ni desplegar a produccion sin el visto bueno del usuario.
