@@ -8,3 +8,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: en RTDB, validar 'monedas bajaron X' por hijo deja reusar una bajada en update() multi-ruta: amarrar compras a un contador +1.
 - 2026-11-25: en Supabase, RLS filtra filas no columnas: buscar tokens/secretos en tablas con lectura publica; requireAdmin va en cada page.tsx, no solo en layout.
 - 2026-11-25: un .validate no corre al borrar; create y update se revisan por separado (secuestro de documentos).
+- 2026-12-10: recalcular a mano las cifras de respuestas demo contra los datos semilla encuentra incoherencias entre trazas que los tests no ven. Comparar fecha de capturas vs codigo antes de juzgar diseno.
