@@ -16,3 +16,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-27: Cario para grabar demo: `npx supabase start -x studio,imgproxy,vector,logflare,mailpit` + `supabase/demo/reiniciar-demo.sh`; build `-Plocal`. Pico y placa es preferencia local (pm clear lo resetea).
 - 2026-11-29: Tode demo local: reiniciar-demo.sh [--con-solicitud] [--pro]; gradle -Plocal :composeApp:assembleCustomerDebug/assembleProviderDebug -> co.tode.app.dev / co.tode.pro.dev. Si /functions/v1 da 503: docker start supabase_edge_runtime_tode.
 - 2026-11-29: Tode: Kotlin y build.gradle.kts en CRLF en git; editar con newline='' y revisar git diff --stat.
+- 2026-12-10: SDK @anthropic-ai/sdk 1.x trae messages.parse + helpers/zod (zodOutputFormat, exige zod 4); resultado en parsed_output. next lint sin .eslintrc abre asistente interactivo.
