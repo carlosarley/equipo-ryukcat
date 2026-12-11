@@ -30,3 +30,6 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-30: Promo 15s nuevo = copiar render.py de C:\Dinotask\tutorial\promo\v2 como base (celular 3D, transiciones) y cambiar solo tomas, textos y tarjeta: sale en una sesion. Cada app con su propia musica sintetizada (no reusar el tema infantil de DinoTask).
 - 2026-11-30: Tapar una linea que aparece a mitad de toma: hallar el cuadro exacto por diferencia de pixeles; mirar 1 cuadro/s deja colar texto. Extraer cada tramo de un clip a su propia carpeta de cuadros.
 - 2026-12-10: ffmpeg 9 ya no acepta -filter_complex_script (usar -/filter_complex archivo) ni -vsync. Zoom suave sin Remotion: scale=eval=frame + crop con x,y en funcion de t. Subtitulos sin whisper: silencedetect; mejor transcribir con VoiceStudio (/elevenlabs/v1/speech-to-text).
+- 2026-12-11: Comprimir una escena con un reloj interno escalado (g=(f-S)*3) en vez de reescribir cada tiempo; los springs siguen bien.
+- 2026-12-11: Morph tarjeta->adorno: primero redondear a circulo, luego viajar, con salidas escalonadas (0/3/6 frames).
+- 2026-12-11: Subtitulos: omitir palabras que ya estan como texto gigante en ese instante; quitar etiquetas que ocupen el tercio inferior.
