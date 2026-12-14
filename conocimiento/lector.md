@@ -14,3 +14,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-30: Las busquedas dan versiones y fechas contradictorias; confirmar en primaria o marcar como secundaria.
 - 2026-12-07: Para el seguimiento semanal, github.com/<repo>/releases por WebFetch da versiones y fechas en una lectura (el año a veces falta: confirmarlo en /commits/<rama>). En github.com/advisories buscar por nombre de paquete y abrir cada GHSA.
 - 2026-12-07: Contar skills y estrellas en el repo real: buscadores y READMEs se contradicen.
+- 2026-12-14: nodejs.org/en/blog/vulnerability/<slug> abre por WebFetch y trae versiones y CVE; github.com/advisories?query=ecosystem%3Anpm+<paquete> filtra por paquete (abrir cada GHSA para versiones); github.com/<repo>/releases?q=<version> muestra parches recientes.

@@ -22,3 +22,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-11: Comprimir una escena con un reloj interno escalado (g=(f-S)*3) en vez de reescribir cada tiempo; los springs siguen bien.
 - 2026-12-11: Morph tarjeta->adorno: primero redondear a circulo, luego viajar, con salidas escalonadas (0/3/6 frames).
 - 2026-12-11: Subtitulos: omitir palabras que ya estan como texto gigante en ese instante; quitar etiquetas que ocupen el tercio inferior.
+- 2026-12-14 (novedad): HyperFrames 0.10.43: policy meta tag en index.html para check/auto y snapshot --elements.

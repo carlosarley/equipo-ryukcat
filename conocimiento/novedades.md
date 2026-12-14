@@ -22,10 +22,23 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 ## Semana 30-nov a 7-dic 2026 (rutina del 7-dic)
 - SEGURIDAD Next.js: release de seguridad programada para el 15-dic-2026 (8 altas; linea 16.5.x; secundaria, anuncio en nextjs.org). Next 16.5.0 estable salio el 2-dic (primaria, GitHub). ryuukcat.click esta en 16.4.6: planear subir a la 16.5.x parcheada despues del 15-dic. -> implementador, pentester
 - SEGURIDAD React CVE-2026-126187 (RSC): versiones corregidas 19.0.9 / 19.1.10 / 19.2.9 / 19.3.1 (advisory GHSA-xqc2-xf4c-x3h3, Critical). Fechas contradictorias entre fuentes (14-oct vs 10-nov). ryuukcat.click en 19.2.4: actualizar. -> implementador
-- SEGURIDAD Node.js: release de seguridad el 9-dic-2026 para lineas 22, 24 y 26 (severidad alta; primaria nodejs.org). Actualizar Node despues del 9-dic. -> implementador
+- SEGURIDAD Node.js: release de seguridad del 9-dic-2026 (ver semana 7-14 dic para versiones). -> implementador
 - SEGURIDAD npm (2-5 dic, ALTAS): tar, cross-spawn (Windows), dompurify, engine.io, websocket-driver, react-router, mongoose, @intlify/core, @convex-dev/auth. Varias son dependencias transitivas: correr `npm audit` en cada proyecto. -> implementador, pentester
 - PHP 8.4: fin de soporte activo el 31-dic-2026 (secundaria); revisar version de Hostinger. -> implementador
 - Claude Code 2.1.333-337 (3-4 dic): hook Interrupt, skills en segundo plano, `/plugin install <git>`, auto mode revisa mas comandos Bash. -> director
 - HyperFrames 0.10.11-0.10.19 (2-7 dic): `hyperframes auto` (efectos y subtitulos a videos de cabeza parlante), preview sellado por defecto. -> animador
 - Playwright 1.65.2 (1-dic): solo dependencias. -> tester
 - Google: core update de diciembre preanunciado (24-nov); no juzgar posiciones hasta una semana despues de terminar. -> seo, estratega, analista
+
+## Semana 7-14 dic 2026 (rutina del 14-dic)
+- SEGURIDAD Node.js (primaria, 9-dic): 17 CVE (4 altas). Usar 22.24.0 / 24.24.0 / 26.15.0 o mas nuevas. -> implementador
+- SEGURIDAD Next.js: 16.5.1 salio el 10-dic (primaria). La release de seguridad del 15-dic sigue programada (8 altas, linea 16.5.x; secundaria): al salir, subir todos los proyectos Next a esa version. -> implementador, pentester
+- React: la 19.3.1 y las corregidas del CVE de RSC (19.2.9, etc.) estan publicadas desde el 14-oct (primaria, GitHub); el aviso es del 10-nov. Sin avisos nuevos. -> implementador
+- npm (10-12 dic): convex / @convex-dev/auth (critico), mongodb (moderado), @circleci/mcp-server-circleci (critico). Ninguno de next, react, supabase, expo ni playwright. -> pentester
+- PHP: sin release nueva; ojo que 8.5.12 (21-oct) ya corregia 2 CVE criticos de RCE: Hostinger debe estar en 8.5.13 / 8.4.28 o mas nuevo. -> implementador
+- Playwright 1.66.0 (10-dic): cambios que rompen (locator.waitForFunction espera promesas, aria snapshot agrega [required], path de cookies con url). Revisar tests al actualizar. -> tester
+- Claude Code 2.1.339-2.1.346 (7-11 dic): subagentes no suben a un modelo mas caro sin pedirlo; sandbox no lee credenciales SSH/nube por defecto; auto mode revisa scripts de hooks. -> director
+- HyperFrames 0.10.34-0.10.43 (11-14 dic): policy meta tag para check/auto, snapshot --elements, soporte Chrome 160. -> animador
+- Expo 59.0.1 / 58.1.3 (12-dic, parches). -> implementador
+- Openverse API api-2026.12.14 (14-dic): Django 6, vistas async; sin cambios de licencias. -> recursos
+- Google: core update de diciembre preanunciado, sin fecha de inicio confirmada al 8-dic; tambien un spam update (secundaria). -> seo
