@@ -18,3 +18,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-10: Al configurar apps Flutter (LocalSend) editando su settings.json, solo tocar claves de texto conocidas; un bool donde va String la tumba. Verificar abriendo la app y con netstat.
 - 2026-12-11: Mostrar previews en HD desde la primera ronda (la 0.25 se ve "fea" y cuesta una ronda). Preguntar el estilo con 2-3 cuadros de prueba antes de construir: personajes costaron 3 rondas y se descartaron.
 - 2026-12-11: VoiceStudio 0.6 (omnivoice-gguf): el preset de rendimiento da 409 (producir.py ya lo tolera) y clonar exige perfil con transcripcion: usar "Carlos Tamayo (mejorada)".
+- 2026-12-21 (novedad): Claude Code admite hasta 64 subagentes en paralelo, pero la regla de 3-5 a la vez sigue por el limite de uso.
