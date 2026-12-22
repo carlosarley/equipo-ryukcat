@@ -24,3 +24,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-11: Subtitulos: omitir palabras que ya estan como texto gigante en ese instante; quitar etiquetas que ocupen el tercio inferior.
 - 2026-12-14 (novedad): HyperFrames 0.10.43: policy meta tag en index.html para check/auto y snapshot --elements.
 - 2026-12-21 (novedad): HyperFrames 0.10.50+: render en Cloud Run restringe la red de la pagina por defecto (PRODUCER_RESTRICT_PAGE_NETWORK=false para abrirla).
+- 2026-12-22: Remotion es gratis hasta 3 personas en la organizacion (Carlos solo: gratis). No saltar a Remotion 5 sin leer la licencia. HyperFrames va en 0.10.63.

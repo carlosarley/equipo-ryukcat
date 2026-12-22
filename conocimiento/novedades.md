@@ -8,7 +8,7 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - NO usar: onetake (no comercial), Open Higgsfield (sin licencia), Collage B-roll (clave de pago). -> todos
 
 ## Semana 23-30 nov 2026 (rutina del 30-nov)
-- SEGURIDAD React Server Components CVE-2026-126187 (RCE sin autenticar, CVSS 9.5; fuente secundaria: aviso canadiense AV26-1152, 12-nov): afecta React < 19.0.9 / 19.1.10 / 19.2.9. ryuukcat.click usa react 19.2.4 pero sale como export estatico (sin servidor RSC en produccion): riesgo bajo en prod, actualizar igual a >= 19.2.9. Revisar cualquier app Next con servidor. -> implementador, pentester
+- SEGURIDAD React Server Components CVE-2026-126187 (RCE sin autenticar, CVSS 9.5; fuente secundaria: aviso canadiense AV26-1152, 12-nov): afecta a los paquetes react-server-dom-webpack, -turbopack y -parcel < 19.0.9 / 19.1.10 / 19.2.9 / 19.3.1 (verificado en GHSA-xqc2-xf4c-x3h3 el 22-dic). ryuukcat.click usa react 19.2.4 pero sale como export estatico (sin servidor RSC en produccion): riesgo bajo en prod, actualizar igual a >= 19.2.9. Revisar cualquier app Next con servidor. -> implementador, pentester
 - SEGURIDAD Next.js lote nov (3-nov, secundaria): 7 avisos medios (cache, cookie HttpOnly en Edge, filtro SVG de imagenes, self-hosted). Corregido en 16.4.5 / 15.5.29. ryuukcat.click ya esta en 16.4.6. -> implementador, pentester
 - SEGURIDAD Node.js (11-nov, primaria nodejs.org): 16 vulnerabilidades HTTP/2 y TLS; corregido en 22.23.5 / 24.22.3 / 26.13.1. Node 20 ya sin soporte. -> implementador
 - SEGURIDAD PHP (19-nov, secundaria): 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13; critico CVE-2026-129289 en PHP-FPM (reuso FastCGI). Revisar version de PHP en el panel de Hostinger (mail.php). -> implementador, pentester
@@ -44,7 +44,7 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - Google: core update de diciembre preanunciado, sin fecha de inicio confirmada al 8-dic; tambien un spam update (secundaria). -> seo
 
 ## Semana 14-21 dic 2026 (rutina del 21-dic)
-- SEGURIDAD Next.js 16.5.2 (15-dic, primaria): corrige 8 avisos (5 altos, 3 moderados: XSS en prefetch, bypass de middleware, cache). Usar 16.5.3 (17-dic, Latest). Parches para 16.4.x y 15.x NO confirmados: subir a 16.5.3. ryuukcat.click (16.4.6) debe actualizarse. -> implementador, pentester
+- SEGURIDAD Next.js 16.5.2 (15-dic, primaria): corrige 8 avisos (5 altos, 3 moderados: XSS en prefetch, bypass de middleware, cache). Usar 16.5.3 (17-dic, Latest). Linea 15: 15.5.31. No hay parche para 16.4.x: subir a 16.5.3. ryukcat.click ya esta en 16.5.3 (22-dic). -> implementador, pentester
 - SEGURIDAD Node.js 26.15.1 (17-dic): CVE-2026-143945 CRITICO en JSON.parse (solo linea 26; Node 22 y 24 no afectados). Linea 22: >= 22.24.0. -> implementador
 - SEGURIDAD PHP (17-dic): releases de seguridad 8.5.14 / 8.4.29 / 8.3.38 / 8.2.37 / 8.6.1. Hostinger debe estar en estas o mas nuevas. -> implementador
 - supabase/studio Docker (4-dic, alta): solo si hay Supabase self-hosted. -> pentester
@@ -54,3 +54,15 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - HyperFrames 0.10.58 (20-dic): en render en la nube (Cloud Run) la red de las paginas queda restringida por defecto (PRODUCER_RESTRICT_PAGE_NETWORK=false para abrirla); check lee videos de telefono. -> animador
 - Google: core update de diciembre del 2 al 18-dic y spam update 8-9 dic (secundaria). Evaluar posiciones desde ~25-dic. -> seo, analista
 - Google Ads: actualizacion de politica de salud (OTC) para enero 2027 (secundaria). -> creativo
+
+## Estudio del 22-dic 2026 (en la compu, verificado en fuentes oficiales salvo que diga lo contrario)
+- MODELOS: Opus 5.6 y Sonnet 5.6 salieron el 21-dic, mismo precio que los 5.5 ($4/$20 y $2/$10 por millon). Haiku 5.5 sigue siendo el Haiku mas nuevo ($0.10/$0.50). El equipo usa alias (opus, sonnet, haiku) y ya resuelven a 5.6 / 5.6 / 5.5 con Claude Code 2.1.355. -> director
+- WhatsApp Business Platform: desde el 1-oct-2026 los mensajes de servicio se cobran; 1.000 gratis por numero al mes; sin metodo de pago Meta deja de entregarlos al pasar el cupo. En Colombia suben utilidad, autenticacion y servicio el 1-ene-2027. -> estratega, redactor, creativo, implementador
+- Next.js: saltarse el Proxy/middleware ya no se trata como vulnerabilidad: la autorizacion va en Server Components, Server Actions y capa de datos. -> implementador, pentester
+- cross-spawn CVE-2026-137199 (critico, Windows): inyeccion al lanzar .bat/.cmd; corregido en 7.1.0 y 6.0.7. -> implementador, pentester
+- PHP 8.2 queda sin soporte el 31-dic-2026; 8.4 pasa a solo seguridad. Usar 8.4 u 8.5. -> implementador
+- Expo SDK 59: expo.dev solo muestra beta (16-dic); las entradas "59.0.x" de arriba son de GitHub. No migrar DinoTask (SDK 57) hasta que expo.dev anuncie la estable. -> implementador
+- Supabase: tokens de URL firmada de Storage exigen expiracion (2-dic); aviso del pooler dedicado CVE-2026-145680 (17-dic, solo vimos el titulo). supabase-kt 4 aun es alpha y cambia de paquete: seguir en 3.x. -> implementador
+- Google: core update de enero 2027 preanunciado el 16-dic, sin fecha (prensa del sector). Search Console tiene informes de IA. -> seo, analista
+- YouTube: etiquetas de IA mas visibles y deteccion automatica desde may-2026. -> publicador, revisor
+- Lemo-Opuscar 2.0.0, HyperFrames 0.10.63, Three.js r188, ffmpeg 9.1, Remotion 4.0.551 (gratis hasta 3 personas). -> realizador, animador

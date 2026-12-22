@@ -12,3 +12,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-07: Para quitar musica pegada a una voz/llanto: VoiceStudio `curl http://127.0.0.1:3900/clean-audio -F "audio=@archivo"` (demucs, gratis, ~1 min). Detectar musica escondida con `showspectrumpic` (lineas horizontales sostenidas).
 - 2026-12-11: Voz de VoiceStudio sale 24 kHz mono (-15 LUFS mono, +3 LU al duplicar): mezclar con ganancia fija y calibrar el master al final con ebur128 a -14,0.
 - 2026-12-11: Ducking desde los tiempos por palabra del JSON (ataque 60 ms, suelta 450 ms, rellenar huecos <0,3 s): sin bombeo y sin sidechaincompress.
+- 2026-12-22: -14 LUFS / -1 dBTP para YouTube es costumbre del sector, no esta en una pagina oficial de YouTube: usarlo, pero no citarlo como norma oficial.

@@ -19,3 +19,7 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-11: Mostrar previews en HD desde la primera ronda (la 0.25 se ve "fea" y cuesta una ronda). Preguntar el estilo con 2-3 cuadros de prueba antes de construir: personajes costaron 3 rondas y se descartaron.
 - 2026-12-11: VoiceStudio 0.6 (omnivoice-gguf): el preset de rendimiento da 409 (producir.py ya lo tolera) y clonar exige perfil con transcripcion: usar "Carlos Tamayo (mejorada)".
 - 2026-12-21 (novedad): Claude Code admite hasta 64 subagentes en paralelo, pero la regla de 3-5 a la vez sigue por el limite de uso.
+- 2026-12-22: Modelos: dejar siempre los ALIAS (opus, sonnet, haiku) en los agentes; se actualizan solos con Claude Code. Comprobar con `claude -p ok --model <alias> --output-format json` (campo modelUsage), no de memoria.
+- 2026-12-22: La rutina de los lunes deja sus lecciones en un PR: si no se integra, el equipo NO aprende (se juntaron 4 semanas). Al empezar la semana mirar `gh pr list -R carlosarley/equipo-ryukcat`, integrar el ultimo (incluye los anteriores) y correr instalar.ps1.
+- 2026-12-22: Un lector puede corregir mal un aviso de seguridad: confirmar con `gh api advisories/<GHSA>` (sin barra inicial en Git Bash) antes de guardar.
+- 2026-12-22: Los subagentes admiten `effort` en su encabezado (low, medium, high, xhigh, max). Opus 5.6 y Sonnet 5.6 arrancan en medium.
