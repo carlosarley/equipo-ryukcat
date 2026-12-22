@@ -54,7 +54,7 @@ $text = ($old.Trim() + "`n`n" + $global.Trim() + "`n`n" + $equipo.Trim()).Trim()
 $SJ = Join-Path $Claude "settings.json"
 $NoBom = New-Object System.Text.UTF8Encoding($false)
 $cfg = [pscustomobject]@{}
-if (Test-Path $SJ) { $cfg = Get-Content $SJ -Raw | ConvertFrom-Json }
+if (Test-Path $SJ) { $cfg = Get-Content $SJ -Raw -Encoding UTF8 | ConvertFrom-Json }
 $cfg | Add-Member -NotePropertyName agent -NotePropertyValue "director" -Force
 [IO.File]::WriteAllText($SJ, ($cfg | ConvertTo-Json -Depth 20), $NoBom)
 

@@ -23,3 +23,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-22: La rutina de los lunes deja sus lecciones en un PR: si no se integra, el equipo NO aprende (se juntaron 4 semanas). Al empezar la semana mirar `gh pr list -R carlosarley/equipo-ryukcat`, integrar el ultimo (incluye los anteriores) y correr instalar.ps1.
 - 2026-12-22: Un lector puede corregir mal un aviso de seguridad: confirmar con `gh api advisories/<GHSA>` (sin barra inicial en Git Bash) antes de guardar.
 - 2026-12-22: Los subagentes admiten `effort` en su encabezado (low, medium, high, xhigh, max). Opus 5.6 y Sonnet 5.6 arrancan en medium.
+- 2026-12-22: instalar.ps1 leia settings.json sin UTF-8 y danaba las tildes en cada corrida (corregido). Tras instalar, comparar settings.json y CLAUDE.md con el respaldo.
