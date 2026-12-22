@@ -10,3 +10,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-11-25: DinoTask: los textos de la app viven en assets/locales/es.json (no en locales/).
 - 2026-11-26: adb no esta en PATH: C:\AndroidSdk\platform-toolsdb.exe. El java del PATH es JDK 25; usar JAVA_HOME (21).
 - 2026-11-26: Antes de planear un video o deploy, revisar git status y versionName: en Clase al Volante la version en produccion (1.5.6) estaba SIN commit, y lo commiteado (1.5.3) era viejo.
+- 2026-12-22: Si una pagina oficial (Meta, Canva, Wix, Google) no abre, firecrawl_scrape si la lee.
