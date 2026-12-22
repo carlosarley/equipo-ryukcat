@@ -6,3 +6,51 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - Video IA: Sora ya no existe (API cerrada 24-sep-2026). Explorar con Veo 3.1 Lite/Fast, final con Veo 3.1 Standard; Kling 3 y Runway Gen-4.5 para escenas reales. -> guionista, animador
 - Preferir video hecho con codigo (HyperFrames, Teardown, Lemo-Opuscar): gratis, editable, sin artefactos. -> animador
 - NO usar: onetake (no comercial), Open Higgsfield (sin licencia), Collage B-roll (clave de pago). -> todos
+
+## Semana 23-30 nov 2026 (rutina del 30-nov)
+- SEGURIDAD React Server Components CVE-2026-126187 (RCE sin autenticar, CVSS 9.5; fuente secundaria: aviso canadiense AV26-1152, 12-nov): afecta React < 19.0.9 / 19.1.10 / 19.2.9. ryuukcat.click usa react 19.2.4 pero sale como export estatico (sin servidor RSC en produccion): riesgo bajo en prod, actualizar igual a >= 19.2.9. Revisar cualquier app Next con servidor. -> implementador, pentester
+- SEGURIDAD Next.js lote nov (3-nov, secundaria): 7 avisos medios (cache, cookie HttpOnly en Edge, filtro SVG de imagenes, self-hosted). Corregido en 16.4.5 / 15.5.29. ryuukcat.click ya esta en 16.4.6. -> implementador, pentester
+- SEGURIDAD Node.js (11-nov, primaria nodejs.org): 16 vulnerabilidades HTTP/2 y TLS; corregido en 22.23.5 / 24.22.3 / 26.13.1. Node 20 ya sin soporte. -> implementador
+- SEGURIDAD PHP (19-nov, secundaria): 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13; critico CVE-2026-129289 en PHP-FPM (reuso FastCGI). Revisar version de PHP en el panel de Hostinger (mail.php). -> implementador, pentester
+- Supabase (sin verificar en primaria): adaptadores Hono/H3/Elysia/NestJS de @supabase/server se eliminan el 1-dic-2026; TLS 1.2 CBC retirado desde 10-nov. -> implementador
+- Claude Code (primaria, changelog 20-25 nov): tareas programadas de hasta 30 dias, skills desde servidores MCP (beta), marketplaces se autoactualizan desde ~30-nov (opt-out "autoUpdate": false). -> director
+- Google core update de noviembre (desde 10-nov, ~2 semanas): no juzgar cambios de posiciones hasta una semana despues de terminar. -> seo, analista
+- Google Ads (11-nov): prohibida la IA que suplanta figuras publicas aunque se etiquete. -> creativo, revisor
+- Analitica (6-16 nov, sin verificar en primaria): GA4 grupos de usuarios y ventanas de atribucion; Meta conversion matching en dispositivo; Google Ads Data Manager ya no exige hash SHA-256. -> analista
+- Playwright 1.65 (5-nov, secundaria): quita Node 20, agrega onlyFailures; revisar cambios incompatibles antes de actualizar. -> tester
+
+## Semana 30-nov a 7-dic 2026 (rutina del 7-dic)
+- SEGURIDAD Next.js: release de seguridad programada para el 15-dic-2026 (8 altas; linea 16.5.x; secundaria, anuncio en nextjs.org). Next 16.5.0 estable salio el 2-dic (primaria, GitHub). ryuukcat.click esta en 16.4.6: planear subir a la 16.5.x parcheada despues del 15-dic. -> implementador, pentester
+- SEGURIDAD React CVE-2026-126187 (RSC): versiones corregidas 19.0.9 / 19.1.10 / 19.2.9 / 19.3.1 (advisory GHSA-xqc2-xf4c-x3h3, Critical). Fechas contradictorias entre fuentes (14-oct vs 10-nov). ryuukcat.click en 19.2.4: actualizar. -> implementador
+- SEGURIDAD Node.js: release de seguridad del 9-dic-2026 (ver semana 7-14 dic para versiones). -> implementador
+- SEGURIDAD npm (2-5 dic, ALTAS): tar, cross-spawn (Windows), dompurify, engine.io, websocket-driver, react-router, mongoose, @intlify/core, @convex-dev/auth. Varias son dependencias transitivas: correr `npm audit` en cada proyecto. -> implementador, pentester
+- PHP 8.4: fin de soporte activo el 31-dic-2026 (secundaria); revisar version de Hostinger. -> implementador
+- Claude Code 2.1.333-337 (3-4 dic): hook Interrupt, skills en segundo plano, `/plugin install <git>`, auto mode revisa mas comandos Bash. -> director
+- HyperFrames 0.10.11-0.10.19 (2-7 dic): `hyperframes auto` (efectos y subtitulos a videos de cabeza parlante), preview sellado por defecto. -> animador
+- Playwright 1.65.2 (1-dic): solo dependencias. -> tester
+- Google: core update de diciembre preanunciado (24-nov); no juzgar posiciones hasta una semana despues de terminar. -> seo, estratega, analista
+
+## Semana 7-14 dic 2026 (rutina del 14-dic)
+- SEGURIDAD Node.js (primaria, 9-dic): 17 CVE (4 altas). Usar 22.24.0 / 24.24.0 / 26.15.0 o mas nuevas. -> implementador
+- SEGURIDAD Next.js: 16.5.1 salio el 10-dic (primaria). La release de seguridad del 15-dic (ver semana 14-21 dic): al salir, subir todos los proyectos Next a esa version. -> implementador, pentester
+- React: la 19.3.1 y las corregidas del CVE de RSC (19.2.9, etc.) estan publicadas desde el 14-oct (primaria, GitHub); el aviso es del 10-nov. Sin avisos nuevos. -> implementador
+- npm (10-12 dic): convex / @convex-dev/auth (critico), mongodb (moderado), @circleci/mcp-server-circleci (critico). Ninguno de next, react, supabase, expo ni playwright. -> pentester
+- PHP: sin release nueva; ojo que 8.5.12 (21-oct) ya corregia 2 CVE criticos de RCE: Hostinger debe estar en 8.5.13 / 8.4.28 o mas nuevo. -> implementador
+- Playwright 1.66.0 (10-dic): cambios que rompen (locator.waitForFunction espera promesas, aria snapshot agrega [required], path de cookies con url). Revisar tests al actualizar. -> tester
+- Claude Code 2.1.339-2.1.346 (7-11 dic): subagentes no suben a un modelo mas caro sin pedirlo; sandbox no lee credenciales SSH/nube por defecto; auto mode revisa scripts de hooks. -> director
+- HyperFrames 0.10.34-0.10.43 (11-14 dic): policy meta tag para check/auto, snapshot --elements, soporte Chrome 160. -> animador
+- Expo 59.0.1 / 58.1.3 (12-dic, parches). -> implementador
+- Openverse API api-2026.12.14 (14-dic): Django 6, vistas async; sin cambios de licencias. -> recursos
+- Google: core update de diciembre preanunciado, sin fecha de inicio confirmada al 8-dic; tambien un spam update (secundaria). -> seo
+
+## Semana 14-21 dic 2026 (rutina del 21-dic)
+- SEGURIDAD Next.js 16.5.2 (15-dic, primaria): corrige 8 avisos (5 altos, 3 moderados: XSS en prefetch, bypass de middleware, cache). Usar 16.5.3 (17-dic, Latest). Parches para 16.4.x y 15.x NO confirmados: subir a 16.5.3. ryuukcat.click (16.4.6) debe actualizarse. -> implementador, pentester
+- SEGURIDAD Node.js 26.15.1 (17-dic): CVE-2026-143945 CRITICO en JSON.parse (solo linea 26; Node 22 y 24 no afectados). Linea 22: >= 22.24.0. -> implementador
+- SEGURIDAD PHP (17-dic): releases de seguridad 8.5.14 / 8.4.29 / 8.3.38 / 8.2.37 / 8.6.1. Hostinger debe estar en estas o mas nuevas. -> implementador
+- supabase/studio Docker (4-dic, alta): solo si hay Supabase self-hosted. -> pentester
+- Expo 59.0.5 (18-dic): react-native-webview 17.1 solo Fabric, exige RN 0.80+ (sin Legacy Architecture). supabase-js 2.120.1 sin cambios que rompan. -> implementador
+- Playwright 1.66.1 (18-dic): solo correcciones. -> tester
+- Claude Code 2.1.347-2.1.353 (14-18 dic): hasta 64 subagentes en paralelo; CLAUDE_CONFIG_DIR ya no carga ~/.claude (cambio que rompe); un hook SubagentStop puede bloquear un reporte; Opus 4.1 con aviso de retiro. -> director
+- HyperFrames 0.10.58 (20-dic): en render en la nube (Cloud Run) la red de las paginas queda restringida por defecto (PRODUCER_RESTRICT_PAGE_NETWORK=false para abrirla); check lee videos de telefono. -> animador
+- Google: core update de diciembre del 2 al 18-dic y spam update 8-9 dic (secundaria). Evaluar posiciones desde ~25-dic. -> seo, analista
+- Google Ads: actualizacion de politica de salud (OTC) para enero 2027 (secundaria). -> creativo
