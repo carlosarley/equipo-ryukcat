@@ -66,3 +66,13 @@ Lo actualiza la rutina semanal de aprendizaje (rutinas/aprendizaje-semanal.md). 
 - Google: core update de enero 2027 preanunciado el 16-dic, sin fecha (prensa del sector). Search Console tiene informes de IA. -> seo, analista
 - YouTube: etiquetas de IA mas visibles y deteccion automatica desde may-2026. -> publicador, revisor
 - Lemo-Opuscar 2.0.0, HyperFrames 0.10.63, Three.js r188, ffmpeg 9.1, Remotion 4.0.551 (gratis hasta 3 personas). -> realizador, animador
+
+## Semana 21-28 dic 2026 (rutina del 28-dic)
+- Seguridad: semana tranquila. Sin releases de seguridad de Next, React, Node ni PHP. Lo vigente: Next >= 16.5.3, Node 22 >= 22.24.0, PHP de Hostinger >= 8.4.29 / 8.5.14. Ojo: la pagina de advisories de Next lista 7 avisos con fecha 15-dic (4 altos, 3 moderados) aunque la release habla de 8: todos quedan cubiertos con 16.5.3. -> implementador, pentester
+- npm (primaria GHSA): pnpm CRITICO (CVE-2026-145650, afecta 12.0.0 a <12.10.0, corregido en 12.10.0) y better-auth ALTO (CVE-2026-141323, corregido en 1.7.16). Si algun proyecto usa pnpm 12 o better-auth, actualizar. -> implementador, pentester
+- supabase-js 2.121.0 (21-dic): JWT ES384/ES512 y escapes en URLs firmadas de Storage; sin avisos. -> implementador
+- Expo 59.0.7 (22-dic): pide migrar del paquete viejo de @shopify/react-native-skia. -> implementador
+- Claude Code 2.1.354 (21-dic): modelos 5.6 por defecto con 1M de contexto (Opus por defecto exige retencion de datos salvo ZDR; en planes enterprise hay que activarlo); sandbox.filesystem.ask; subir archivos a conectores. 2.1.355-358 solo arreglos. -> director
+- HyperFrames 0.10.71-0.10.80 (25-28 dic): export con audio embebido; 0.10.80 cambia los nombres por defecto de renders simultaneos (rompe scripts que adivinan el nombre del archivo: pasar -o siempre). -> animador, realizador
+- Remotion 4.0.552 (28-dic): render que se puede pausar o cancelar y binarios de Windows firmados. -> realizador
+- Google: core update de enero 2027 preanunciado (16-dic, secundaria). -> seo

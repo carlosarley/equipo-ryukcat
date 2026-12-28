@@ -7,3 +7,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-09: render.mjs probado: 8 s a 1920x1080 30 fps ~15 s con 2 workers en la nube; master.py dejo -14.3 LUFS y -1.2 dBTP. alimiter necesita level=false o renormaliza y se pasa del pico.
 - 2026-12-09: Lemo-Opuscar exige ffmpeg 7+ (6.x recorta el audio en loudnorm). Desde la 2.0.0 (12-nov-2026) guias, estilos y prompts son CC BY-NC 4.0: nuestras peliculas son nuestras, tambien comerciales y sin credito; no publicar ni redistribuir esos documentos.
 - 2026-12-22: Fijar version de Three.js por proyecto y leer la guia de migracion antes de subir (r188 salio el 21-dic). Scripts viejos de Blender: probar con `blender -b` en 5.2 LTS (cambio la API de Geometry Nodes; dato de fuente secundaria).
+- 2026-12-28 (novedad): Remotion 4.0.552 permite pausar o cancelar un render; HyperFrames 0.10.80: usar siempre -o en renders.
