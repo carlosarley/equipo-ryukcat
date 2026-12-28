@@ -23,3 +23,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-21 (novedad): Next >= 16.5.3 en todos los proyectos (16.5.2 corrigio 5 avisos altos; sin parche confirmado para 16.4.x). PHP de Hostinger >= 8.4.29 / 8.5.14. Expo 59.0.5: webview solo Fabric, RN 0.80+.
 - 2026-12-22: Autorizacion nunca solo en middleware/Proxy de Next: repetirla en Server Components, Server Actions y consultas. Revisar cross-spawn >= 7.1.0 (Windows) con `npm ls cross-spawn`.
 - 2026-12-22: Bot de WhatsApp Cloud API: contar mensajes de servicio (1.000 gratis al mes por numero) y tener metodo de pago, o deja de responder al pasar el cupo.
+- 2026-12-28 (novedad): pnpm 12 < 12.10.0 tiene falla critica (CVE-2026-145650) y better-auth < 1.7.16 una alta: revisar si algun proyecto los usa.

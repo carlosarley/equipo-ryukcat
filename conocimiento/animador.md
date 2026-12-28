@@ -25,3 +25,4 @@ Lecciones verificadas en trabajos reales. Una linea cada una, con fecha. Maximo 
 - 2026-12-14 (novedad): HyperFrames 0.10.43: policy meta tag en index.html para check/auto y snapshot --elements.
 - 2026-12-21 (novedad): HyperFrames 0.10.50+: render en Cloud Run restringe la red de la pagina por defecto (PRODUCER_RESTRICT_PAGE_NETWORK=false para abrirla).
 - 2026-12-22: Remotion es gratis hasta 3 personas en la organizacion (Carlos solo: gratis). No saltar a Remotion 5 sin leer la licencia. HyperFrames va en 0.10.63.
+- 2026-12-28 (novedad): HyperFrames 0.10.80 cambia los nombres por defecto de renders simultaneos: pasar siempre -o con el nombre de salida.
